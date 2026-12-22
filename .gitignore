@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Kişisel ses kayıtları (yanlışlıkla depoya gönderilmesin)
+kayitlar/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.aup3
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
