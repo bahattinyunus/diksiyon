@@ -1,5 +1,9 @@
 # Diyafram ve Nefes Kontrolü
 
+![Üst göğüs nefesi ve diyafram nefesi karşılaştırması](../gorseller/diyafram-nefesi.jpg)
+
+> **Sol:** Üst göğüs/omuz nefesi (sığ hava hacmi, omuz ve boyun gerginliği). **Sağ:** Diyafram destekli nefes (omuzlar sabit, diyafram düzleşir, alt kaburgalar yanlara ve öne genişler).
+
 ## Temel Fizyoloji: "Nefes Karına Dolmaz"
 
 Günlük anlatımda "nefesi karnına al" denir; anatomik olarak hava her zaman **akciğerlere** dolar. Diyafram, göğüs boşluğu ile karın boşluğunu ayıran kubbe biçimli kastır:

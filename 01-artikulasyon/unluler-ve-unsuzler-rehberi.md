@@ -35,6 +35,21 @@ Konuşmanın anlaşılırlığını taşıyan ana omurga **ünlülerdir**. Çene
 
 ## 2. Türkçedeki Ünsüzler ve Çıkış Yerleri
 
+![Konuşma organları ve eklemleme yerleri](../gorseller/eklemleme-yerleri.jpg)
+
+| No | Konuşma Organı / Bölge | Örnek Sesler |
+| :---: | :--- | :--- |
+| **1** | Dudaklar | `p, b, m` (çift dudak); `f, v` (diş–dudak) |
+| **2** | Üst dişler | `f, v` |
+| **3** | Diş yuvası (alveol) | `t, d, s, z, n, l, r` |
+| **4** | Sert damak | `ç, c, ş, j, y`, ince `l` |
+| **5** | Yumuşak damak (art damak) | `k, g` |
+| **6** | Geniz boşluğu | `m, n` (geniz ünsüzleri) |
+| **7** | Dil ucu | `t, d, n, l, r, s, z` |
+| **8** | Dil gövdesi / arkası | Ünlü tınıları, `k, g` |
+| **9** | Yutak (farinks) | Rezonans ve ses kanalı |
+| **10** | Gırtlak ve ses telleri | Ötümlü/ötümsüz ayrımı, `h` |
+
 *Ötümsüz (sert)* ünsüzler (`f, s, t, k, ç, ş, h, p`) ses telleri titreşmeden; *ötümlü (yumuşak)* ünsüzler ses telleri titreşerek çıkarılır. Hatırlama kalıbı: **"FıStıKÇı ŞaHaP"**.
 
 | Çıkış Yeri | Patlamalı | Yarı Patlamalı | Sürtünmeli | Genizsi | Akıcı / Kayıcı |
@@ -103,4 +118,4 @@ Sözcük sonu ve ortasındaki `r` sesleri acele konuşurken düşme eğiliminded
 
 ---
 
-← [Ses Oluşumu ve Hijyen](../00-temeller/ses-olusumu-ve-hijyen.md) · İleri: [Tekerleme Ses Grupları →](../02-tekerlemeler/ses-gruplari-rehberi.md)
+← [İstanbul Türkçesi İlkeleri](../00-temeller/istanbul-turkcesi-ilkeleri.md) · İleri: [Çene, Dudak ve Dil Egzersizleri →](cene-dudak-dil-egzersizleri.md)

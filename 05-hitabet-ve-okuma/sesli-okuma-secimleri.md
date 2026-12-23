@@ -87,4 +87,4 @@ python araclar/pratik_sayaci.py okuma 05-hitabet-ve-okuma/ornek.md --hiz 130
 
 ---
 
-← [Konuşma Kusurları](../04-konusma-kusurlari/hata-teshis-ve-duzeltme.md) · İleri: [Günlük 15 Dakika Rutini →](../06-pratik-programlar/gunluk-15-dakika.md)
+← [Konuşma Kusurları](../04-konusma-kusurlari/hata-teshis-ve-duzeltme.md) · İleri: [Sunum ve İkna Akışı →](sunum-ve-ikna-akisi.md)

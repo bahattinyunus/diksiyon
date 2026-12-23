@@ -1,0 +1,47 @@
+name: Doğrulama ve Testler
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tekerleme veri setini doğrula
+        run: python araclar/pratik_sayaci.py dogrula
+
+      - name: Birim testlerini çalıştır
+        run: python -m unittest discover -s testler -v
+
+      - name: Markdown bağlantıları ve UTF-8 kontrolü
+        run: |
+          python -c "
+          import pathlib, re, sys
+          broken = []
+          for md in pathlib.Path('.').rglob('*.md'):
+              if '.git' in md.parts:
+                  continue
+              text = md.read_text(encoding='utf-8')
+              for m in re.finditer(r'!?\[[^\]]*\]\(([^)]+)\)', text):
+                  target = m.group(1)
+                  if target.startswith(('http://', 'https://', '#', 'mailto:')):
+                      continue
+                  path_part = target.split('#')[0]
+                  if path_part and not (md.parent / path_part).resolve().exists():
+                      broken.append((str(md), target))
+          if broken:
+              print('Kırık bağlantılar:', broken)
+              sys.exit(1)
+          print('Tüm Markdown dosyaları ve bağlantılar geçerli.')
+          "

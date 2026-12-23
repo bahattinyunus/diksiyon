@@ -1,3 +1,5 @@
+![diksiyon — Açık kaynaklı Türkçe diksiyon çalışma deposu](gorseller/diksiyon-banner.jpg)
+
 # diksiyon
 
 Türkçede nefes, sesletim, vurgu, konuşma kusurlarını düzeltme ve etkili hitabet için açık kaynaklı eğitim ve başvuru deposu.
@@ -63,9 +65,9 @@ Diksiyon; hızlı tekerleme okumak veya yapay bir spiker tonu taklit etmek deği
 ## Hızlı Başlangıç
 
 1. **Başlangıç kaydını al:** [`05-hitabet-ve-okuma/ornek.md`](05-hitabet-ve-okuma/ornek.md) metnini telefonla kaydet ve [`degerlendirme-rubrigi.md`](06-pratik-programlar/degerlendirme-rubrigi.md) ile puanla.
-2. **Günlük rutini başlat:** [`gunluk-15-dakika.md`](06-pratik-programlar/gunluk-15-dakika.md) her gün uygulanacak kısa akıştır.
-3. **30 günlük planı takip et:** [`30-gunluk-plan.md`](06-pratik-programlar/30-gunluk-plan.md) gün gün hangi modülü çalışacağını gösterir.
-4. **Aracı kullan:** `python araclar/pratik_sayaci.py tekerleme --adet 3` ile günün tekerlemelerini seç.
+2. **Tarayıcıda veya terminalde çalış:** Etkileşimli çalışma stüdyosu için [`uygulama/index.html`](uygulama/index.html) dosyasını tarayıcıda açabilir ya da `python araclar/pratik_sayaci.py oturum` komutunu çalıştırabilirsin.
+3. **Günlük rutini başlat:** [`gunluk-15-dakika.md`](06-pratik-programlar/gunluk-15-dakika.md) her gün uygulanacak kısa akıştır.
+4. **30 günlük planı takip et:** [`30-gunluk-plan.md`](06-pratik-programlar/30-gunluk-plan.md) gün gün hangi modülü çalışacağını gösterir.
 
 ---
 
@@ -80,8 +82,11 @@ Diksiyon; hızlı tekerleme okumak veya yapay bir spiker tonu taklit etmek deği
 | [`04-konusma-kusurlari/`](04-konusma-kusurlari/) | Ses yutma, aşınma, dolgu sesler, yöresel etkilerden geçiş | Farkındalık ve sade konuşma |
 | [`05-hitabet-ve-okuma/`](05-hitabet-ve-okuma/) | Haber, düz yazı, şiir ve sunum metinleri; durak işaretli örnekler | Gerçek senaryoda uygulama |
 | [`06-pratik-programlar/`](06-pratik-programlar/) | 15 dakikalık günlük rutin, 30 günlük plan, öz değerlendirme rubriği | Düzenli takip ve puanlama |
-| [`veri/`](veri/) | Yapılandırılmış tekerleme ve çalışma cümlesi veri seti (`JSON`) | Otomasyon ve grup bazlı filtreleme |
-| [`araclar/`](araclar/) | Bağımlılıksız nefes sayacı, tekerleme seçici ve okuma süresi aracı (`Python`) | Etkileşimli pratik |
+| [`veri/`](veri/) | Yapılandırılmış tekerleme ve çalışma cümlesi veri seti (52 kayıt, `JSON`) | Grup ve zorluk bazlı filtreleme |
+| [`araclar/`](araclar/) | Bağımlılıksız Python CLI (`nefes`, `tekerleme`, `metronom`, `okuma`, `gunluk`, `oturum`) | Terminalden etkileşimli pratik |
+| [`uygulama/`](uygulama/) | Çevrimdışı çalışan tek dosyalık web çalışma stüdyosu (`index.html`) | Nefes çemberi, kartlar, teleprompter, rubrik |
+| [`gorseller/`](gorseller/) | Özel eğitim diyagramları (diyafram nefesi, konuşma organları, kapak) | Görsel kavrama |
+| [`testler/`](testler/) | `unittest` birim testleri ve GitHub Actions CI doğrulaması | Veri ve kod tutarlılığı |
 | [`kaynaklar/`](kaynaklar/) | Kategorize edilmiş kaynak listesi ve bağlantılar | Derinleşme |
 
 ```text
@@ -89,28 +94,41 @@ diksiyon/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
+├── .github/workflows/ci.yml             # Otomatik şema, birim testi ve bağlantı kontrolü
+├── gorseller/
+│   ├── diksiyon-banner.jpg              # Depo kapak görseli
+│   ├── diyafram-nefesi.jpg              # Göğüs nefesi vs. diyafram nefesi diyagramı
+│   └── eklemleme-yerleri.jpg            # Konuşma organları ve eklemleme bölgeleri (1–10)
 ├── 00-temeller/
 │   ├── diyafram-ve-nefes.md             # Solunum fizyolojisi, kontrol testleri, egzersizler
-│   └── ses-olusumu-ve-hijyen.md         # 4 aşama, rezonans, ısınma, ses sağlığı
+│   ├── ses-olusumu-ve-hijyen.md         # 4 aşama, rezonans, ısınma, ses sağlığı
+│   └── istanbul-turkcesi-ilkeleri.md    # Standart sesletim ve ölçülü konuşma dengesi
 ├── 01-artikulasyon/
-│   └── unluler-ve-unsuzler-rehberi.md   # 8 ünlü, ünsüz matrisi, ğ, açık/kapalı e, IPA
+│   ├── unluler-ve-unsuzler-rehberi.md   # 8 ünlü, ünsüz matrisi, ğ, açık/kapalı e, IPA
+│   └── cene-dudak-dil-egzersizleri.md   # Çene, dudak, dil ısınma ve çeviklik rutini
 ├── 02-tekerlemeler/
-│   └── ses-gruplari-rehberi.md          # 3 geçiş kuralı ve grup çalışma sırası
+│   └── ses-gruplari-rehberi.md          # 3 geçiş kuralı ve 12 ses grubu çalışma sırası
 ├── 03-vurgu-tonlama-durak/
 │   └── vurgu-ulama-durak-ezgi.md        # Sözcük/cümle vurgusu, ulama, durak işaretleme
 ├── 04-konusma-kusurlari/
 │   └── hata-teshis-ve-duzeltme.md       # Atlama, aşınma, gevşeklik, dolgu sesler, yöre ağzı
 ├── 05-hitabet-ve-okuma/
 │   ├── sesli-okuma-secimleri.md         # Haber, düz yazı, şiir ve doğaçlama sunum pratiği
+│   ├── sunum-ve-ikna-akisi.md           # Ethos-pathos-logos, sahne stresi, soru-cevap
+│   ├── haber-ve-siir-metinleri.md       # Durak işaretli haber, belgesel ve klasik şiir seçkisi
 │   └── ornek.md                         # Başlangıç/final kaydı ve süre ölçümü için örnek metin
 ├── 06-pratik-programlar/
 │   ├── gunluk-15-dakika.md              # Günlük kısa rutin
 │   ├── 30-gunluk-plan.md                # Gün 1'den Gün 30'a tam çalışma planı
 │   └── degerlendirme-rubrigi.md         # 1–5 puanlık öz değerlendirme cetveli
 ├── veri/
-│   └── tekerlemeler.json                # Ses gruplarına göre sınıflandırılmış JSON veri seti
+│   └── tekerlemeler.json                # 12 grup, 3 zorluk seviyesi, 52 kayıtlı JSON veri seti
 ├── araclar/
-│   └── pratik_sayaci.py                 # Sıfır bağımlılıklı Python CLI (nefes, tekerleme, süre)
+│   └── pratik_sayaci.py                 # Sıfır bağımlılıklı Python CLI
+├── uygulama/
+│   └── index.html                       # Tarayıcıda çevrimdışı çalışan pratik stüdyosu
+├── testler/
+│   └── test_pratik_sayaci.py            # Python unittest doğrulama paketi
 └── kaynaklar/
     └── tum-kaynaklar.md                 # Kategorize edilmiş tam kaynak listesi ve bağlantılar
 ```
@@ -214,19 +232,33 @@ diksiyon/
 git clone https://github.com/bahattinyunus/diksiyon.git
 cd diksiyon
 
+# Rehberli 15 dakikalık günlük oturum
+python araclar/pratik_sayaci.py oturum
+
 # Zamanlı diyafram nefesi (4 al / 4 tut / 8 ver, 5 tur)
 python araclar/pratik_sayaci.py nefes --al 4 --tut 4 --ver 8 --tur 5
 
-# Rastgele veya ses grubuna göre tekerleme seç
+# Rastgele veya ses grubuna / zorluğa göre tekerleme seç
 python araclar/pratik_sayaci.py tekerleme --adet 3
-python araclar/pratik_sayaci.py tekerleme --grup s-s --adet 2
+python araclar/pratik_sayaci.py tekerleme --grup s-s --zorluk orta --adet 2
 python araclar/pratik_sayaci.py tekerleme --tur geleneksel
 
-# Mevcut ses gruplarını ve kayıt sayılarını listele
+# Mevcut ses gruplarını ve zorluk dağılımını listele
 python araclar/pratik_sayaci.py gruplar
+
+# Konuşma ritmi için görsel metronom (130 BPM, 30 sn)
+python araclar/pratik_sayaci.py metronom --bpm 130 --sure 30
 
 # Metin için hedef okuma süresi hesapla (varsayılan ~130 kelime/dk)
 python araclar/pratik_sayaci.py okuma 05-hitabet-ve-okuma/ornek.md --hiz 130
+
+# Günlük çalışma kaydı ekle ve özet görüntüle (kayitlar/pratik_gunlugu.csv)
+python araclar/pratik_sayaci.py gunluk --sure 15 --puan 22 --grup s-s --not "Son hece netliği"
+python araclar/pratik_sayaci.py gunluk --ozet
+
+# Veri setini ve birim testlerini doğrula
+python araclar/pratik_sayaci.py dogrula
+python -m unittest discover -s testler -v
 ```
 
 > Linux/macOS'ta `python` yerine `python3` kullanman gerekebilir. Windows'ta Türkçe karakterler bozuk görünürse terminalde `chcp 65001` çalıştır.
@@ -238,6 +270,7 @@ python araclar/pratik_sayaci.py okuma 05-hitabet-ve-okuma/ornek.md --hiz 130
   "id": "ss-01",
   "grup": "s-s",
   "tur": "geleneksel",
+  "zorluk": "kolay",
   "metin": "Şu köşe yaz köşesi, şu köşe kış köşesi, ortada su şişesi.",
   "odak": "Diş ıslığı (s) ile damak sürtünmelisi (ş) ayrımı",
   "yaygin_hata": "'Su şişesi' geçişinde 's' sesinin 'ş'ye kayması"

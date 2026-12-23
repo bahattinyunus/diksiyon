@@ -44,4 +44,4 @@ Sesi boğazı sıkarak büyütmek yerine boşluklarda yankılatmak ses yorgunlu�
 
 ---
 
-← [Diyafram ve Nefes](diyafram-ve-nefes.md) · İleri: [Ünlüler ve Ünsüzler →](../01-artikulasyon/unluler-ve-unsuzler-rehberi.md)
+← [Diyafram ve Nefes](diyafram-ve-nefes.md) · İleri: [İstanbul Türkçesi İlkeleri →](istanbul-turkcesi-ilkeleri.md)

@@ -1,11 +1,12 @@
 {
-  "surum": "1.1",
-  "aciklama": "Ses gruplarına göre sınıflandırılmış diksiyon tekerleme ve çalışma cümleleri",
+  "surum": "2.0",
+  "aciklama": "Ses gruplarına ve zorluk düzeyine göre sınıflandırılmış Türkçe diksiyon tekerleme ve çalışma cümleleri",
   "tekerlemeler": [
     {
       "id": "bpm-01",
       "grup": "b-p-m",
       "tur": "geleneksel",
+      "zorluk": "kolay",
       "metin": "Bir berber bir berbere, gel beraber bir berber dükkânı açalım demiş.",
       "odak": "Dudak patlamalılarının (b/p) net ayrımı ve ritim kontrolü",
       "yaygin_hata": "Hızlanırken ikinci hecedeki 'r' sesinin düşmesi"
@@ -14,6 +15,7 @@
       "id": "bpm-02",
       "grup": "b-p-m",
       "tur": "geleneksel",
+      "zorluk": "orta",
       "metin": "Pireli peyniri perhizli pireler tepelerse pireli peynirler de pırpır eder.",
       "odak": "Dudak çevikliği ve nefes ekonomisi",
       "yaygin_hata": "Nefes yetmeyince son iki kelimenin sıkıştırılarak yutulması"
@@ -22,14 +24,34 @@
       "id": "bpm-03",
       "grup": "b-p-m",
       "tur": "geleneksel",
+      "zorluk": "kolay",
       "metin": "Bu mum umumumuzun mumu.",
       "odak": "Yuvarlak 'u' ünlüsüyle genizsi 'm' netliği",
       "yaygin_hata": "'Umumumuzun' sözcüğünde orta hecelerin eksiltilmesi"
     },
     {
+      "id": "bpm-04",
+      "grup": "b-p-m",
+      "tur": "geleneksel",
+      "zorluk": "orta",
+      "metin": "Paşa tasıyla beş has tas kayısı hoşafı.",
+      "odak": "Dudak patlamalısı 'p/b' ve sürtünmeli 'ş/s/h' geçişi",
+      "yaygin_hata": "'Kayısı hoşafı' geçişinde hece birleştirme"
+    },
+    {
+      "id": "bpm-05",
+      "grup": "b-p-m",
+      "tur": "calisma-cumlesi",
+      "zorluk": "ileri",
+      "metin": "Pembe panjurlu bahçede bekleyen mimar, pürüzsüz mermer basamakları planlı biçimde belirledi.",
+      "odak": "Art arda gelen 'p-b-m' öbeklerinde eşit şiddet ve temiz ünlüler",
+      "yaygin_hata": "'Pürüzsüz' ve 'basamakları' sözcüklerinde son hece zayıflaması"
+    },
+    {
       "id": "fv-01",
       "grup": "f-v",
       "tur": "calisma-cumlesi",
+      "zorluk": "kolay",
       "metin": "Fırtınalı vakitlerde verimli fikirler, ferah ve vurgulu ifadelerle fark edilir.",
       "odak": "Üst diş–alt dudak teması (f/v) ve nefes sızıntısını sınırlama",
       "yaygin_hata": "Hava fazlasıyla dudak sürtünmesinin boğulması"
@@ -38,14 +60,34 @@
       "id": "fv-02",
       "grup": "f-v",
       "tur": "calisma-cumlesi",
+      "zorluk": "orta",
       "metin": "Vefalı fırıncı, ferah vitrinde farklı fırın ürünlerini vakitlice verdi.",
       "odak": "Ötümsüz 'f' ve ötümlü 'v' geçiş temizliği",
       "yaygin_hata": "'Vefalı' ve 'farklı' sözcüklerinde 'f/v' yer değiştirmesi"
     },
     {
+      "id": "fv-03",
+      "grup": "f-v",
+      "tur": "calisma-cumlesi",
+      "zorluk": "orta",
+      "metin": "Fevzi, fıstıklı fırın böreğini fırından vakit kaybetmeden verimli biçimde çıkardı.",
+      "odak": "Hızlı 'f-v' ardışıklığında nefes tasarrufu",
+      "yaygin_hata": "'Fevzi' ve 'fırından' geçişinde 'v' sesinin zayıflaması"
+    },
+    {
+      "id": "fv-04",
+      "grup": "f-v",
+      "tur": "calisma-cumlesi",
+      "zorluk": "ileri",
+      "metin": "Felsefe fakültesindeki verimli konferansta, farklı vurgularla ifade edilen fikirler fazlasıyla faydalı bulundu.",
+      "odak": "Uzun cümlede 'f/v' sürtünmesi ve anlam durağı planlaması",
+      "yaygin_hata": "'Fakültesindeki' ve 'fazlasıyla' sözcüklerinde orta hece yutma"
+    },
+    {
       "id": "dt-01",
       "grup": "d-t",
       "tur": "geleneksel",
+      "zorluk": "kolay",
       "metin": "Dal tartar kartal kalkar, kartal kalkar dal tartar.",
       "odak": "Dil ucu atakları ve ötümlü/ötümsüz (d/t) geçişi",
       "yaygin_hata": "Hece sonundaki 'l' ve 'r' seslerinin birbirine karışması"
@@ -54,6 +96,7 @@
       "id": "dt-02",
       "grup": "d-t",
       "tur": "geleneksel",
+      "zorluk": "orta",
       "metin": "Adem madene gitmiş, Adem madende badem yemiş. Mademki Adem madende badem yemiş, niye bize getirmemiş?",
       "odak": "Genizsi (m) ve diş-damak (d) koordinasyonu",
       "yaygin_hata": "'Getirmemiş' sözcüğündeki hecelerin kısaltılarak okunması"
@@ -62,14 +105,34 @@
       "id": "dt-03",
       "grup": "d-t",
       "tur": "geleneksel",
+      "zorluk": "ileri",
       "metin": "Al bu takatukaları takatukacıya takatukalatmaya götür. Takatukacı takatukaları takatukalamam derse, takatukacıdan takatukaları takatukalatmadan al da gel.",
       "odak": "Ardışık 't-k' patlamalılarında tempo ve nefes yönetimi",
       "yaygin_hata": "Tekrarlanan 'taka-tuka' zincirinde hece atlama"
     },
     {
+      "id": "dt-04",
+      "grup": "d-t",
+      "tur": "geleneksel",
+      "zorluk": "orta",
+      "metin": "Tuzsuz tutmaç tuzu tatmaz, tuzlu tutmaç tuzu tutar.",
+      "odak": "Diş-diş yuvası 't' patlaması ve 'z/s' netliği",
+      "yaygin_hata": "'Tutmaç' ve 'tatmaz' geçişinde ünlülerin karışması"
+    },
+    {
+      "id": "dt-05",
+      "grup": "d-t",
+      "tur": "calisma-cumlesi",
+      "zorluk": "ileri",
+      "metin": "Dört duvar arasında dikkatle çalışan deneyimli tasarımcı, tüm ayrıntıları titizlikle denetledi.",
+      "odak": "Yuvarlak ünlüler ve ardışık 'd-t-n' atakları",
+      "yaygin_hata": "'Titizlikle' ve 'denetledi' sözcüklerinde 't/d' yumuşaması"
+    },
+    {
       "id": "ss-01",
       "grup": "s-s",
       "tur": "geleneksel",
+      "zorluk": "kolay",
       "metin": "Şu köşe yaz köşesi, şu köşe kış köşesi, ortada su şişesi.",
       "odak": "Diş ıslığı (s) ile damak sürtünmelisi (ş) ayrımı",
       "yaygin_hata": "'Su şişesi' geçişinde 's' sesinin 'ş'ye kayması"
@@ -78,6 +141,7 @@
       "id": "ss-02",
       "grup": "s-s",
       "tur": "geleneksel",
+      "zorluk": "orta",
       "metin": "Şemsi Paşa pasajında sesi büzüşesiceler.",
       "odak": "Önlü/artlı yuvarlak ünlüler arasında s-ş temizliği",
       "yaygin_hata": "'Büzüşesiceler' ek zincirinde ünsüz sırasının şaşması"
@@ -86,14 +150,34 @@
       "id": "ss-03",
       "grup": "s-s",
       "tur": "geleneksel",
+      "zorluk": "orta",
       "metin": "Sizin damda var beş boz başlı beş boz ördek, bizim damda var beş boz başlı beş boz ördek.",
       "odak": "Ötümlü 'z' ve ötümsüz 's/ş' ayrımı",
       "yaygin_hata": "'Beş boz başlı' öbeğinde 'z' sesinin 's'ye sertleşmesi"
     },
     {
+      "id": "ss-04",
+      "grup": "s-s",
+      "tur": "geleneksel",
+      "zorluk": "ileri",
+      "metin": "Bu yoğurdu mayalamalı da mı saklamalı, mayalamamalı da mı saklamalı; şu şemsiyeyi açmalı da mı taşımalı, açmamalı da mı taşımalı?",
+      "odak": "Uzun soru ritmi, 's-ş' ayrımı ve nefes ekonomisi",
+      "yaygin_hata": "İkinci yarıda nefes bitince hızlanıp hece yutma"
+    },
+    {
+      "id": "ss-05",
+      "grup": "s-s",
+      "tur": "calisma-cumlesi",
+      "zorluk": "kolay",
+      "metin": "Sessiz sokakta sıralanan süslü şemsiyeler, sabah ışığında seçkin bir sahne oluşturdu.",
+      "odak": "Başlangıç düzeyi 's' ve 'ş' konum ayrımı",
+      "yaygin_hata": "'Süslü şemsiyeler' öbeğinde dudak yuvarlaklığının kaybolması"
+    },
+    {
       "id": "cc-01",
       "grup": "c-c",
       "tur": "geleneksel",
+      "zorluk": "ileri",
       "metin": "Çatalca'da topal çoban çatal yapıp çatal satar, nesi için Çatalca'da topal çoban çatal yapıp çatal satar? Kârı için Çatalca'da topal çoban çatal yapıp çatal satar.",
       "odak": "'Ç' netliği, soru-cevap tonlaması ve ince 'k/a' ('kârı') kullanımı",
       "yaygin_hata": "'Kârı' sözcüğünü inceltmeden 'karı' gibi okumak"
@@ -102,6 +186,7 @@
       "id": "cc-02",
       "grup": "c-c",
       "tur": "geleneksel",
+      "zorluk": "kolay",
       "metin": "O pikap, şu pikap, bu pikap; çık çıkabilirsen işin içinden.",
       "odak": "'Ç' patlaması ve vurgu geçişleri",
       "yaygin_hata": "'Çıkabilirsen' sözcüğünde orta hecelerin yuvarlanması"
@@ -110,14 +195,25 @@
       "id": "cc-03",
       "grup": "c-c",
       "tur": "calisma-cumlesi",
+      "zorluk": "orta",
       "metin": "Cömert camcı, canlı çiçekleri çerçeveleyip çalışkan çıraklara çabucak çıkardı.",
       "odak": "Ötümlü 'c' ile ötümsüz 'ç' arasındaki net geçiş",
       "yaygin_hata": "'Çerçeveleyip' sözcüğünde 'r' ve 'l' seslerinin düşmesi"
     },
     {
+      "id": "cc-04",
+      "grup": "c-c",
+      "tur": "geleneksel",
+      "zorluk": "orta",
+      "metin": "Ocak kıvılcımlandırıcılarından mısın, kapı gıcırdatıcılarından mısın?",
+      "odak": "Ardışık 'c-ç-k' ve uzun ek zincirinde netlik",
+      "yaygin_hata": "'Kıvılcımlandırıcılarından' sözcüğünde orta hece kaybı"
+    },
+    {
       "id": "kg-01",
       "grup": "k-g-r",
       "tur": "geleneksel",
+      "zorluk": "kolay",
       "metin": "Kırk kırık küp, kırkının da kulpu kırık kara küp.",
       "odak": "Art damak patlamalıları (k) ve 'r' titreşimi",
       "yaygin_hata": "'Kırkının' ve 'kulpu' içinde hece yuvarlama"
@@ -126,6 +222,7 @@
       "id": "kg-02",
       "grup": "k-g-r",
       "tur": "geleneksel",
+      "zorluk": "orta",
       "metin": "Şu yoğurdu sarımsaklasak da mı saklasak, sarımsaklamasak da mı saklasak?",
       "odak": "Soru ezgisi, 'k-s' geçişi ve yumuşak 'g' ('yoğurdu')",
       "yaygin_hata": "'Sarımsaklamasak' sözcüğünde hece sıkıştırma"
@@ -134,14 +231,34 @@
       "id": "kg-03",
       "grup": "k-g-r",
       "tur": "geleneksel",
+      "zorluk": "kolay",
       "metin": "Kartal kalkar dal sarkar, dal sarkar kartal kalkar.",
       "odak": "Art damak 'k' ve hece sonu 'r/l' dengesi",
       "yaygin_hata": "Sözcük sonu 'r' seslerinin düşmesi"
     },
     {
+      "id": "kg-04",
+      "grup": "k-g-r",
+      "tur": "geleneksel",
+      "zorluk": "ileri",
+      "metin": "Gül dibi bülbül dili gibi, bülbül dili gül dibi gibi.",
+      "odak": "İnce 'g' ([ɟ]) ile yuvarlak 'ü' ve 'l/b' geçişi",
+      "yaygin_hata": "'Bülbül dili' geçişinde 'l' ve 'd' seslerinin karışması"
+    },
+    {
+      "id": "kg-05",
+      "grup": "k-g-r",
+      "tur": "calisma-cumlesi",
+      "zorluk": "orta",
+      "metin": "Karlı kırlarda gezen göçmen kuşlar, gün doğarken geniş gölün kıyısına kondu.",
+      "odak": "Kalın 'k/g' ve ince 'k/g' konum farkını hissetme",
+      "yaygin_hata": "'Göçmen' ve 'gölün' sözcüklerinde 'ö' ünlüsünün düzleşmesi"
+    },
+    {
       "id": "r-01",
       "grup": "r",
       "tur": "calisma-cumlesi",
+      "zorluk": "orta",
       "metin": "Ressam Recep, rengârenk resimleri çerçeveleyip rafın ortasına rahatça yerleştirdi.",
       "odak": "Sözcük başı, ortası ve sonu 'r' tutarlılığı",
       "yaygin_hata": "'Yerleştirdi' ve 'rahatça' sözcüklerinde 'r' zayıflaması"
@@ -150,14 +267,34 @@
       "id": "r-02",
       "grup": "r",
       "tur": "calisma-cumlesi",
+      "zorluk": "kolay",
       "metin": "Bir araba ağır ağır yürürken her köşede durur, yolcuları birer birer indirir.",
       "odak": "Hece sonu 'r' sesini düşürmeden doğal söyleme",
       "yaygin_hata": "'Birer birer' ve 'yürürken' sözcüklerinde 'r' yutma"
     },
     {
+      "id": "r-03",
+      "grup": "r",
+      "tur": "geleneksel",
+      "zorluk": "ileri",
+      "metin": "Kırk kartal kırk kurdu kırda kovaladı, kırk kurt kırk kartaldan kırda kaçamadı.",
+      "odak": "Yoğun 'r-k' birleşimlerinde temiz hece akışı",
+      "yaygin_hata": "'Kırk kartal' ve 'kırk kurt' öbeklerinde ilk 'r'nin düşmesi"
+    },
+    {
+      "id": "r-04",
+      "grup": "r",
+      "tur": "calisma-cumlesi",
+      "zorluk": "orta",
+      "metin": "Rüzgârlı bir erken bahar sabahında, ırmak kenarındaki sıralar ağır ağır ısındı.",
+      "odak": "İnce 'g' ('rüzgâr') ve yumuşak hece sonu 'r' dengesi",
+      "yaygin_hata": "'Rüzgârlı' sözcüğünde 'g'yi kalınlaştırmak veya 'r'yi yutmak"
+    },
+    {
       "id": "l-01",
       "grup": "l",
       "tur": "calisma-cumlesi",
+      "zorluk": "orta",
       "metin": "Alaca lale tarlasında laleli lambalar parlarken, hayali planlar kolayca şekillendi.",
       "odak": "Kalın ve ince 'l' seslerini doğru yerde konumlandırma",
       "yaygin_hata": "'Hayali' ve 'lale' sözcüklerinde 'l' sesinin fazla kalınlaşması"
@@ -166,14 +303,34 @@
       "id": "l-02",
       "grup": "l",
       "tur": "calisma-cumlesi",
+      "zorluk": "ileri",
       "metin": "Protokolü kabul edilen kontrol planı, alkolü dışarıda bırakan rol dağılımıyla tamamlandı.",
       "odak": "TDK standart ince 'l' alan alıntı sözcükler ve ince ekler",
       "yaygin_hata": "'Kontrolü', 'kabul', 'alkolü' ve 'rol' sözcüklerini kalın 'l' ile okumak"
     },
     {
+      "id": "l-03",
+      "grup": "l",
+      "tur": "geleneksel",
+      "zorluk": "kolay",
+      "metin": "Lale'nin leylakları leyleklerin yuvasına yakın lalelikte sallanır.",
+      "odak": "İnce 'l' akıcılığı ve ünlü netliği",
+      "yaygin_hata": "'Leylakları' ve 'leyleklerin' geçişinde 'y' sesinin kaybolması"
+    },
+    {
+      "id": "l-04",
+      "grup": "l",
+      "tur": "calisma-cumlesi",
+      "zorluk": "orta",
+      "metin": "Kalbi temiz olan yolculuk ekibi, festival alanında saatlerce bilimsel belge inceledi.",
+      "odak": "'Kalp/kalbi', 'festival', 'saatlerce' sözcüklerinde ince 'l' ve uzun ünlü",
+      "yaygin_hata": "'Kalbi' ve 'festival' sözcüklerinde 'l'nin kalınlaşması"
+    },
+    {
       "id": "yg-01",
       "grup": "yumusak-g",
       "tur": "calisma-cumlesi",
+      "zorluk": "kolay",
       "metin": "Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürümek daha doğruydu.",
       "odak": "'ğ' sesini sertleştirmeden ünlü uzaması veya hafif 'y' geçişiyle söyleme",
       "yaygin_hata": "'Değil' kelimesini aşırı sert gırtlak sesiyle veya bozuk 'diil' biçiminde okumak"
@@ -182,14 +339,34 @@
       "id": "yg-02",
       "grup": "yumusak-g",
       "tur": "calisma-cumlesi",
+      "zorluk": "orta",
       "metin": "Öğretmen, soğuk havada sağlam bir eğitim için değerli öğütler verdi.",
       "odak": "Yuvarlak ve ince ünlülerde yumuşak 'g' akıcılığı",
       "yaygin_hata": "'Öğretmen' ve 'öğütler' sözcüklerinde gırtlak sürtünmesi oluşturmak"
     },
     {
+      "id": "yg-03",
+      "grup": "yumusak-g",
+      "tur": "calisma-cumlesi",
+      "zorluk": "orta",
+      "metin": "Boğaz kıyısındaki ağaçların gölgesinde, ağır ağır doğan güneşi seyrettiğimiz o öğle vakti unutulmazdı.",
+      "odak": "Ünlü uzaması ('ağaç', 'ağır', 'öğle') ve iki ünlü arası geçiş ('boğaz', 'doğan')",
+      "yaygin_hata": "'Seyrettiğimiz' sözcüğünde orta hecelerin yutulması"
+    },
+    {
+      "id": "yg-04",
+      "grup": "yumusak-g",
+      "tur": "calisma-cumlesi",
+      "zorluk": "ileri",
+      "metin": "Eğer değişime direnmez ve doğruluktan şaşmazsanız, çağdaş bilgiye ulaşmak düşündüğünüzden daha kolaydır.",
+      "odak": "Farklı konumlardaki 'ğ'leri tek akışta doğal bağlama",
+      "yaygin_hata": "'Düşündüğünüzden' sözcüğünde 'ü-ğ-ü' geçişinin kopması"
+    },
+    {
       "id": "h-01",
       "grup": "h",
       "tur": "geleneksel",
+      "zorluk": "kolay",
       "metin": "Üç tunç tas has hoş haşhaş.",
       "odak": "Gırtlak sürtünmelisi 'h' ve 'ş/ç' geçişi",
       "yaygin_hata": "'Haşhaş' sözcüğünde ilk veya ikinci 'h' sesinin düşmesi"
@@ -198,14 +375,34 @@
       "id": "h-02",
       "grup": "h",
       "tur": "calisma-cumlesi",
+      "zorluk": "orta",
       "metin": "Hava hafifçe serinlerken herkes heyecanla bahçedeki sohbete hızla hazırlandı.",
       "odak": "Sözcük içi 'h' sesini ('bahçe', 'sohbet') yutmama",
       "yaygin_hata": "'Bahçedeki' ve 'sohbete' sözcüklerinde 'h'yi tamamen düşürmek"
     },
     {
+      "id": "h-03",
+      "grup": "h",
+      "tur": "calisma-cumlesi",
+      "zorluk": "orta",
+      "metin": "Hâl hatır soran hikâyeci, kahve eşliğinde tarihî mahallenin hatıralarını hoş bir dille anlattı.",
+      "odak": "Uzun ünlü ('hâl', 'tarihî') ve sözcük içi 'h' netliği",
+      "yaygin_hata": "'Kahve' ve 'mahallenin' sözcüklerinde 'h' düşmesi"
+    },
+    {
+      "id": "h-04",
+      "grup": "h",
+      "tur": "calisma-cumlesi",
+      "zorluk": "ileri",
+      "metin": "Haftalık rehberlik toplantısında hedeflerin hassasiyetle değerlendirilmesi herkesin hoşuna gitti.",
+      "odak": "Resmî anlatımda 'h' temizliği ve solunum desteği",
+      "yaygin_hata": "'Rehberlik' sözcüğünde 'h'nin yutulup 'reberlik' gibi söylenmesi"
+    },
+    {
       "id": "unlu-01",
       "grup": "unlu",
       "tur": "calisma-cumlesi",
+      "zorluk": "kolay",
       "metin": "Ördek, ürkek ve örtük gölgede özenle yüzerken dört büyük kütük suya düştü.",
       "odak": "Yuvarlak ünlülerde (ö/ü/o/u) dudak ileri uzatma ve net ayrım",
       "yaygin_hata": "'Ö' ve 'ü' seslerinin dudak tembelliğiyle düzleşmesi"
@@ -214,14 +411,34 @@
       "id": "unlu-02",
       "grup": "unlu",
       "tur": "calisma-cumlesi",
+      "zorluk": "orta",
       "metin": "Gece beş kişi kendi yerinde beklerken, ders için erken gelen genç geç kaldı.",
       "odak": "Kapalıya yakın 'e' (gece, beş, kendi, yer) ve daha açık 'e' (ders, erken, genç, geç) dengesi",
       "yaygin_hata": "Tüm 'e' seslerini aşırı yayvan 'ä' biçiminde söylemek"
     },
     {
+      "id": "unlu-03",
+      "grup": "unlu",
+      "tur": "calisma-cumlesi",
+      "zorluk": "kolay",
+      "metin": "Ilık rüzgâr kırlardan iliklere işlerken, sık ağaçların arkasındaki ince izler silindi.",
+      "odak": "Dar düz ünlüler ('ı' ve 'i') arasındaki dil konumu ayrımı",
+      "yaygin_hata": "'Ilık' ve 'ilik' geçişinde dilin yeterince hareket etmemesi"
+    },
+    {
+      "id": "unlu-04",
+      "grup": "unlu",
+      "tur": "calisma-cumlesi",
+      "zorluk": "ileri",
+      "metin": "Ölçülü konuşma kültürü, özgüvenli ve özenli sözcük seçimiyle bütün görüşmelere güç katar.",
+      "odak": "Kesintisiz ince yuvarlak ünlülerde ('ö/ü') çene ve dudak kontrolü",
+      "yaygin_hata": "Uzun seride dudakların yorulup 'ö/ü' seslerinin 'o/u'ya kayması"
+    },
+    {
       "id": "uzun-01",
       "grup": "uzun",
       "tur": "geleneksel",
+      "zorluk": "ileri",
       "metin": "Çekoslovakyalılaştıramadıklarımızdan mısınız, yoksa Çekoslovakyalılaştırabildiklerimizden misiniz?",
       "odak": "Uzun ek zincirlerinde eşit hece netliği ve soru vurgusu",
       "yaygin_hata": "Orta hecelerde ritmi kaybedip son ekleri sıkıştırmak"
@@ -230,9 +447,28 @@
       "id": "uzun-02",
       "grup": "uzun",
       "tur": "calisma-cumlesi",
+      "zorluk": "ileri",
       "metin": "Uluslararasılaştırılamayan uygulamaların sürdürülebilirliğini değerlendirebilmek için dikkatlice dinledik.",
       "odak": "Modern çok heceli sözcüklerde nefes planlaması ve hece bütünlüğü",
       "yaygin_hata": "Sözcük ortasında nefessiz kalıp hece yutmak"
+    },
+    {
+      "id": "uzun-03",
+      "grup": "uzun",
+      "tur": "geleneksel",
+      "zorluk": "orta",
+      "metin": "Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine davranmayın.",
+      "odak": "Eklemeli dil ritmi ve hece bölme disiplini",
+      "yaygin_hata": "Tek solukta hızlanıp orta ekleri atlamak"
+    },
+    {
+      "id": "uzun-04",
+      "grup": "uzun",
+      "tur": "calisma-cumlesi",
+      "zorluk": "orta",
+      "metin": "Kişiselleştirilebilir bilgilendirme sistemlerinin erişilebilirliğini sistematikleştirerek geliştirdik.",
+      "odak": "Teknik ve akademik sunum terimlerinde temiz ek telaffuzu",
+      "yaygin_hata": "'-leştir-' ve '-ebilir-' ek zincirlerinin yuvarlanması"
     }
   ]
 }
