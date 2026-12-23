@@ -76,17 +76,17 @@ Diksiyon; hızlı tekerleme okumak veya yapay bir spiker tonu taklit etmek deği
 | Dizin | Kapsam | Temel Çıktı |
 | :--- | :--- | :--- |
 | [`00-temeller/`](00-temeller/) | Diyafram solunumu, ses üretim mekanizması, ses hijyeni | Sağlam nefes desteği ve doğru duruş |
-| [`01-artikulasyon/`](01-artikulasyon/) | 8 ünlü, açık/kapalı `e`, ünsüz çıkış yerleri, `ğ`, çene-dudak-dil egzersizleri | Harf ve hece netliği |
-| [`02-tekerlemeler/`](02-tekerlemeler/) | Ses gruplarına göre sınıflandırılmış alıştırma rehberi | Temiz geçiş ve kas hafızası |
+| [`01-artikulasyon/`](01-artikulasyon/) | 8 ünlü, ünsüz çıkış yerleri, `ğ`, çene-dudak-dil, TDK telaffuz rehberi | Harf, hece ve standart söyleyiş netliği |
+| [`02-tekerlemeler/`](02-tekerlemeler/) | 16 ses grubuna göre sınıflandırılmış alıştırma rehberi | Temiz geçiş ve kas hafızası |
 | [`03-vurgu-tonlama-durak/`](03-vurgu-tonlama-durak/) | Sözcük ve cümle vurgusu, ulama, anlam durağı, ritim ve ezgi | Anlam aktarımı ve tekdüzelikten çıkış |
 | [`04-konusma-kusurlari/`](04-konusma-kusurlari/) | Ses yutma, aşınma, dolgu sesler, yöresel etkilerden geçiş | Farkındalık ve sade konuşma |
-| [`05-hitabet-ve-okuma/`](05-hitabet-ve-okuma/) | Haber, düz yazı, şiir ve sunum metinleri; durak işaretli örnekler | Gerçek senaryoda uygulama |
-| [`06-pratik-programlar/`](06-pratik-programlar/) | 15 dakikalık günlük rutin, 30 günlük plan, öz değerlendirme rubriği | Düzenli takip ve puanlama |
-| [`veri/`](veri/) | Yapılandırılmış tekerleme ve çalışma cümlesi veri seti (52 kayıt, `JSON`) | Grup ve zorluk bazlı filtreleme |
-| [`araclar/`](araclar/) | Bağımlılıksız Python CLI (`nefes`, `tekerleme`, `metronom`, `okuma`, `gunluk`, `oturum`) | Terminalden etkileşimli pratik |
-| [`uygulama/`](uygulama/) | Çevrimdışı çalışan tek dosyalık web çalışma stüdyosu (`index.html`) | Nefes çemberi, kartlar, teleprompter, rubrik |
+| [`05-hitabet-ve-okuma/`](05-hitabet-ve-okuma/) | Haber, düz yazı, şiir, Vikikaynak kamu malı antoloji, mülakat ve mikrofon | Gerçek senaryoda uygulama |
+| [`06-pratik-programlar/`](06-pratik-programlar/) | 15 dakikalık günlük rutin, 30 günlük plan, rubrik, haftalık test/analiz | Düzenli takip ve objektif ölçüm |
+| [`veri/`](veri/) | 6 yapılandırılmış JSON veri seti (**570+ kayıt**; TDK, Wiktionary, Vikikaynak) | Arama, sınav, analiz ve filtreleme |
+| [`araclar/`](araclar/) | Bağımlılıksız Python CLI (`pratik_sayaci.py`) + canlı veri çekici (`veri_cek.py`) | Terminal pratik, analiz ve veri zenginleştirme |
+| [`uygulama/`](uygulama/) | 8 sekmeli, %100 çevrimdışı web stüdyosu (`index.html` + `veri_paketi.js`) | Nefes, metronom, kayıt, sözlük, analiz, sınav, grafik |
 | [`gorseller/`](gorseller/) | Özel eğitim diyagramları (diyafram nefesi, konuşma organları, kapak) | Görsel kavrama |
-| [`testler/`](testler/) | `unittest` birim testleri ve GitHub Actions CI doğrulaması | Veri ve kod tutarlılığı |
+| [`testler/`](testler/) | `unittest` birim testleri ve GitHub Actions CI doğrulaması | Veri, ayrıştırıcı ve kod tutarlılığı |
 | [`kaynaklar/`](kaynaklar/) | Kategorize edilmiş kaynak listesi ve bağlantılar | Derinleşme |
 
 ```text
@@ -105,9 +105,10 @@ diksiyon/
 │   └── istanbul-turkcesi-ilkeleri.md    # Standart sesletim ve ölçülü konuşma dengesi
 ├── 01-artikulasyon/
 │   ├── unluler-ve-unsuzler-rehberi.md   # 8 ünlü, ünsüz matrisi, ğ, açık/kapalı e, IPA
-│   └── cene-dudak-dil-egzersizleri.md   # Çene, dudak, dil ısınma ve çeviklik rutini
+│   ├── cene-dudak-dil-egzersizleri.md   # Çene, dudak, dil ısınma ve çeviklik rutini
+│   └── telaffuz-ve-tdk-rehberi.md       # İnce l, ^, kısaltmalar ve yer adı vurguları
 ├── 02-tekerlemeler/
-│   └── ses-gruplari-rehberi.md          # 3 geçiş kuralı ve 12 ses grubu çalışma sırası
+│   └── ses-gruplari-rehberi.md          # 3 geçiş kuralı ve 16 ses grubu çalışma sırası
 ├── 03-vurgu-tonlama-durak/
 │   └── vurgu-ulama-durak-ezgi.md        # Sözcük/cümle vurgusu, ulama, durak işaretleme
 ├── 04-konusma-kusurlari/
@@ -116,19 +117,31 @@ diksiyon/
 │   ├── sesli-okuma-secimleri.md         # Haber, düz yazı, şiir ve doğaçlama sunum pratiği
 │   ├── sunum-ve-ikna-akisi.md           # Ethos-pathos-logos, sahne stresi, soru-cevap
 │   ├── haber-ve-siir-metinleri.md       # Durak işaretli haber, belgesel ve klasik şiir seçkisi
+│   ├── kamu-mali-antoloji.md            # Vikikaynak kamu malı klasik eser rehberi
+│   ├── mulakat-ve-mikrofon-rehberi.md   # Mülakat, çevrimiçi toplantı ve mikrofon tekniği
 │   └── ornek.md                         # Başlangıç/final kaydı ve süre ölçümü için örnek metin
 ├── 06-pratik-programlar/
 │   ├── gunluk-15-dakika.md              # Günlük kısa rutin
 │   ├── 30-gunluk-plan.md                # Gün 1'den Gün 30'a tam çalışma planı
-│   └── degerlendirme-rubrigi.md         # 1–5 puanlık öz değerlendirme cetveli
+│   ├── degerlendirme-rubrigi.md         # 1–5 puanlık öz değerlendirme cetveli
+│   └── haftalik-test-ve-analiz.md       # Haftalık sınav, sözlük ve metin analizi protokolü
 ├── veri/
-│   └── tekerlemeler.json                # 12 grup, 3 zorluk seviyesi, 52 kayıtlı JSON veri seti
+│   ├── tekerlemeler.json                # 16 grup, 3 zorluk seviyesi, 160 kayıt (sürüm 3.0)
+│   ├── telaffuz_sozlugu.json            # 230 kayıt (TDK GTS + Wiktionary IPA zenginleştirmeli)
+│   ├── okuma_metinleri.json             # 6 türde durak/vurgu işaretli 24 sesli okuma metni
+│   ├── kamu_mali_antoloji.json          # Vikikaynak'tan çekilen kamu malı klasik eserler
+│   ├── egzersizler.json                 # 6 kategoride 48 adım adım egzersiz
+│   ├── diksiyon_testi.json              # 6 kategoride 80 çoktan seçmeli test sorusu
+│   └── istatistik.json                  # Otomatik üretilen veri seti manifestosu
 ├── araclar/
-│   └── pratik_sayaci.py                 # Sıfır bağımlılıklı Python CLI
+│   ├── pratik_sayaci.py                 # Bağımlılıksız Python CLI ve metin analiz motoru
+│   └── veri_cek.py                      # Canlı TDK, Wiktionary ve Vikikaynak veri çekici
 ├── uygulama/
-│   └── index.html                       # Tarayıcıda çevrimdışı çalışan pratik stüdyosu
+│   ├── index.html                       # 8 sekmeli çevrimdışı web çalışma stüdyosu
+│   └── veri_paketi.js                   # Tüm 6 veri setinin çevrimdışı JS paketi
 ├── testler/
-│   └── test_pratik_sayaci.py            # Python unittest doğrulama paketi
+│   ├── test_pratik_sayaci.py            # Temel CLI ve tekerleme testleri
+│   └── test_veri_ve_araclar.py          # Çoklu veri seti, analiz ve ayrıştırıcı testleri
 └── kaynaklar/
     └── tum-kaynaklar.md                 # Kategorize edilmiş tam kaynak listesi ve bağlantılar
 ```
@@ -256,8 +269,29 @@ python araclar/pratik_sayaci.py okuma 05-hitabet-ve-okuma/ornek.md --hiz 130
 python araclar/pratik_sayaci.py gunluk --sure 15 --puan 22 --grup s-s --not "Son hece netliği"
 python araclar/pratik_sayaci.py gunluk --ozet
 
-# Veri setini ve birim testlerini doğrula
+# Telaffuz sözlüğünde arama (TDK + IPA doğrulamalı)
+python araclar/pratik_sayaci.py sozluk --ara alkol
+python araclar/pratik_sayaci.py sozluk --kategori ince-l --rastgele --adet 5
+
+# Metin diksiyon, ulama, 5+ heceli sözcük ve telaffuz tuzağı analizi
+python araclar/pratik_sayaci.py analiz 05-hitabet-ve-okuma/ornek.md
+
+# Yapılandırılmış egzersiz ve okuma metni / Vikikaynak kamu malı antoloji seçimi
+python araclar/pratik_sayaci.py egzersiz --kategori nefes --adet 2
+python araclar/pratik_sayaci.py metin --tur haber --isaretli
+python araclar/pratik_sayaci.py metin --antoloji
+
+# Çoktan seçmeli diksiyon sınavı (80 soru havuzu)
+python araclar/pratik_sayaci.py sinav --adet 10
+python araclar/pratik_sayaci.py sinav --kategori ince-l --adet 3 --onizleme
+
+# Canlı kaynaklardan (TDK GTS, Wiktionary, Vikikaynak) veri güncelleme ve paketleme
+python araclar/veri_cek.py
+python araclar/pratik_sayaci.py disa-aktar
+
+# Tüm 6 veri setini ve istatistikleri doğrula
 python araclar/pratik_sayaci.py dogrula
+python araclar/pratik_sayaci.py istatistik
 python -m unittest discover -s testler -v
 ```
 

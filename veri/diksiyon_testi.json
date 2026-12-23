@@ -1,0 +1,646 @@
+{
+  "surum": "1.0",
+  "aciklama": "6 kategoride 80 çoktan seçmeli Türkçe diksiyon, telaffuz ve hitabet değerlendirme sorusu",
+  "sorular": [
+    {
+      "id": "tst-001",
+      "kategori": "telaffuz",
+      "soru": "Aşağıdakilerden hangisi standart Türkçede doğru söyleniş ve yazılıştır?",
+      "secenekler": ["eşortman", "eşofman", "eşorfman", "eşoftman"],
+      "dogru_indeks": 1,
+      "aciklama": "Fransızca kökenli 'eşofman' sözcüğüne 'r' veya 't' sesi eklemek artma (ses türemesi) hatasıdır."
+    },
+    {
+      "id": "tst-002",
+      "kategori": "telaffuz",
+      "soru": "Hangi seçenekteki sözcükte göçüşme (ses yer değiştirmesi) hatası YOKTUR?",
+      "secenekler": ["kiprik", "eşki", "yanlız", "kirpik"],
+      "dogru_indeks": 3,
+      "aciklama": "Doğru biçimler: kirpik, ekşi ve yalnız."
+    },
+    {
+      "id": "tst-003",
+      "kategori": "telaffuz",
+      "soru": "'Sürpriz' sözcüğünün doğru sesletimi aşağıdakilerden hangisidir?",
+      "secenekler": ["süpriz", "sürpiriz", "sürpriz", "supriz"],
+      "dogru_indeks": 2,
+      "aciklama": "İlk hecedeki 'r' düşürülmez ve 'p-r' arasına ünlü türetilmez: sür-priz."
+    },
+    {
+      "id": "tst-004",
+      "kategori": "telaffuz",
+      "soru": "Aşağıdakilerden hangisi TDK'ye göre doğru yazım ve söyleyişe uygundur?",
+      "secenekler": ["şöför", "şoför", "şöfor", "şofor"],
+      "dogru_indeks": 1,
+      "aciklama": "İlk hece yuvarlak kalın 'o', ikinci hece 'ö' iledir: şoför."
+    },
+    {
+      "id": "tst-005",
+      "kategori": "telaffuz",
+      "soru": "'Herkes' sözcüğünün sonundaki ünsüz nasıl seslendirilir?",
+      "secenekler": ["z", "ş", "s", "ç"],
+      "dogru_indeks": 2,
+      "aciklama": "'Herkez' söyleyişi yanlıştır; ötümsüz 's' ile 'herkes' okunur."
+    },
+    {
+      "id": "tst-006",
+      "kategori": "telaffuz",
+      "soru": "Hangisi doğru söyleyişe uygundur?",
+      "secenekler": ["orjinal", "orijinal", "orijinâl", "orjinel"],
+      "dogru_indeks": 1,
+      "aciklama": "İkinci 'i' ünlüsü düşürülmeden 'o-ri-ji-nal' biçiminde söylenir."
+    },
+    {
+      "id": "tst-007",
+      "kategori": "telaffuz",
+      "soru": "Aşağıdakilerden hangisi doğrudur?",
+      "secenekler": ["eksoz", "egzos", "egzoz", "egzost"],
+      "dogru_indeks": 2,
+      "aciklama": "Standart TDK biçimi 'egzoz'dur; sonuna 't' eklenmez."
+    },
+    {
+      "id": "tst-008",
+      "kategori": "telaffuz",
+      "soru": "Hangisi doğru söyleniştir?",
+      "secenekler": ["dinazor", "dinozor", "dinozör", "denozor"],
+      "dogru_indeks": 1,
+      "aciklama": "İkinci hecede 'a' değil 'o' vardır: di-no-zor."
+    },
+    {
+      "id": "tst-009",
+      "kategori": "telaffuz",
+      "soru": "'Laboratuvar' sözcüğünün doğru sesletimi hangisidir?",
+      "secenekler": ["labaratuar", "laboratuar", "labratuvar", "laboratuvar"],
+      "dogru_indeks": 3,
+      "aciklama": "Sözcükte hem 'o' hem de sondan önceki 'v' sesi korunur: la-bo-ra-tu-var."
+    },
+    {
+      "id": "tst-010",
+      "kategori": "telaffuz",
+      "soru": "Aşağıdakilerden hangisi doğru yazım ve söyleyişe sahiptir?",
+      "secenekler": ["antreman", "antrenman", "anterman", "antireman"],
+      "dogru_indeks": 1,
+      "aciklama": "Ortadaki 'n' sesi düşürülmez: an-tren-man."
+    },
+    {
+      "id": "tst-011",
+      "kategori": "telaffuz",
+      "soru": "'Şarj' sözcüğünün son sesi hangisidir?",
+      "secenekler": ["z", "ş", "j", "c"],
+      "dogru_indeks": 2,
+      "aciklama": "'Şarz' değil, ötümlü ön damak sürtünmelisi 'j' ile 'şarj' okunur."
+    },
+    {
+      "id": "tst-012",
+      "kategori": "telaffuz",
+      "soru": "Aşağıdakilerden hangisi doğrudur?",
+      "secenekler": ["yalnış", "yanlış", "yanış", "yalınış"],
+      "dogru_indeks": 1,
+      "aciklama": "'Yanılmak' kökünden geldiği için doğru biçim 'yanlış'tır; 'yalnız' ise 'yalın' kökünden gelir."
+    },
+    {
+      "id": "tst-013",
+      "kategori": "telaffuz",
+      "soru": "Hangisi doğru söyleniştir?",
+      "secenekler": ["meyva", "meyve", "miyve", "mefve"],
+      "dogru_indeks": 1,
+      "aciklama": "Son hecede 'a' değil 'e' vardır: mey-ve."
+    },
+    {
+      "id": "tst-014",
+      "kategori": "telaffuz",
+      "soru": "Aşağıdaki çiftlerden hangisinde yazım ve söyleyiş doğrudur?",
+      "secenekler": ["döküman", "doküman", "dökuman", "dokuman"],
+      "dogru_indeks": 1,
+      "aciklama": "İlk hece 'o', ikinci hece 'ü' iledir: do-kü-man."
+    },
+    {
+      "id": "tst-015",
+      "kategori": "telaffuz",
+      "soru": "Hangisi doğrudur?",
+      "secenekler": ["kılavuz", "klavuz", "kılevuz", "kulavuz"],
+      "dogru_indeks": 0,
+      "aciklama": "İlk hecede 'ı' ünlüsü mutlaka korunur: kı-la-vuz."
+    },
+    {
+      "id": "tst-016",
+      "kategori": "telaffuz",
+      "soru": "TDK'ye göre hangisi doğrudur?",
+      "secenekler": ["insiyatif", "inisiyatif", "inisiyatifler", "inesiyatif"],
+      "dogru_indeks": 1,
+      "aciklama": "'N'den sonraki 'i' düşürülmez: i-ni-si-ya-tif."
+    },
+    {
+      "id": "tst-017",
+      "kategori": "telaffuz",
+      "soru": "Aşağıdakilerden hangisi doğrudur?",
+      "secenekler": ["entellektüel", "entelektüel", "entellektuel", "entelüktüel"],
+      "dogru_indeks": 1,
+      "aciklama": "Tek 'l' ile 'en-te-lek-tü-el' biçiminde yazılır ve söylenir."
+    },
+    {
+      "id": "tst-018",
+      "kategori": "telaffuz",
+      "soru": "'Mütevazı' (alçak gönüllü) sözcüğünün son ünlüsü hangisidir?",
+      "secenekler": ["i", "ı", "u", "ü"],
+      "dogru_indeks": 1,
+      "aciklama": "'Mütevazı' (ı) alçak gönüllü demektir; 'mütevazi' (i) paralel demektir."
+    },
+    {
+      "id": "tst-019",
+      "kategori": "telaffuz",
+      "soru": "Hangisi doğru söyleniştir?",
+      "secenekler": ["gardrop", "gardırop", "gardurap", "gardırap"],
+      "dogru_indeks": 1,
+      "aciklama": "'D' ve 'r' arasında 'ı' vardır: gar-dı-rop."
+    },
+    {
+      "id": "tst-020",
+      "kategori": "telaffuz",
+      "soru": "Aşağıdakilerden hangisi doğrudur?",
+      "secenekler": ["traş", "tıraş", "tıras", "tras"],
+      "dogru_indeks": 1,
+      "aciklama": "'T' ve 'r' arasında 'ı' vardır: tı-raş."
+    },
+    {
+      "id": "tst-021",
+      "kategori": "ince-l",
+      "soru": "'Alkol' sözcüğüne belirtme durumu eki getirildiğinde hangisi doğru okunur?",
+      "secenekler": ["alkolu", "alkolü", "alkolı", "alkola"],
+      "dogru_indeks": 1,
+      "aciklama": "Alıntı sözcükteki ince 'l' nedeniyle ek ince ünlüyle gelir: alkolü."
+    },
+    {
+      "id": "tst-022",
+      "kategori": "ince-l",
+      "soru": "'Kontrol' sözcüğünün doğru eklenmiş biçimi hangisidir?",
+      "secenekler": ["kontrolu", "kontrolü", "kontrola", "kontrolı"],
+      "dogru_indeks": 1,
+      "aciklama": "'Kontrol' ince 'l' taşır; bu yüzden ek 'kontrolü' biçimindedir."
+    },
+    {
+      "id": "tst-023",
+      "kategori": "ince-l",
+      "soru": "'Protokol' sözcüğü yönelme veya belirtme eki aldığında nasıl söylenir?",
+      "secenekler": ["protokola / protokolu", "protokole / protokolü", "protokolı", "protokolla"],
+      "dogru_indeks": 1,
+      "aciklama": "İnce 'l' sebebiyle ekler ince ünlülüdür: protokole, protokolü."
+    },
+    {
+      "id": "tst-024",
+      "kategori": "ince-l",
+      "soru": "'Santral' sözcüğünün çoğul biçimi aşağıdakilerden hangisidir?",
+      "secenekler": ["santrallar", "santraller", "santırallar", "santreller"],
+      "dogru_indeks": 1,
+      "aciklama": "TDK'ye göre 'santral' sözcüğü ince 'l' ile söylenir ve 'santraller' ekini alır."
+    },
+    {
+      "id": "tst-025",
+      "kategori": "ince-l",
+      "soru": "Aşağıdakilerden hangisi DOĞRU ek almıştır?",
+      "secenekler": ["saata", "saate", "saatın", "saatlar"],
+      "dogru_indeks": 1,
+      "aciklama": "'Saat' sözcüğü son ünsüzünün ince tınısı nedeniyle ince ünlülü ek alır: saate, saatler."
+    },
+    {
+      "id": "tst-026",
+      "kategori": "ince-l",
+      "soru": "'Hakikat' sözcüğüne belirtme eki getirildiğinde hangisi doğrudur?",
+      "secenekler": ["hakikatı", "hakikati", "hakikata", "hakikatta"],
+      "dogru_indeks": 1,
+      "aciklama": "Standart ek 'hakikati' biçimindedir."
+    },
+    {
+      "id": "tst-027",
+      "kategori": "ince-l",
+      "soru": "'Kabul' sözcüğünün doğru eklenmiş hâli hangisidir?",
+      "secenekler": ["kabulu", "kabulü", "kabula", "kabullar"],
+      "dogru_indeks": 1,
+      "aciklama": "İnce 'l' nedeniyle 'kabulü', 'kabulünü' biçiminde söylenir."
+    },
+    {
+      "id": "tst-028",
+      "kategori": "ince-l",
+      "soru": "'Rol' sözcüğüne iyelik eki getirildiğinde hangisi doğrudur?",
+      "secenekler": ["rolu", "rolü", "rola", "rolum"],
+      "dogru_indeks": 1,
+      "aciklama": "'Rol' ince 'l' ile söylenir: rolü, rolüm."
+    },
+    {
+      "id": "tst-029",
+      "kategori": "ince-l",
+      "soru": "'Kalp' sözcüğüne belirtme eki getirildiğinde doğru söyleniş hangisidir?",
+      "secenekler": ["kalbı", "kalbi", "kalpa", "kalpı"],
+      "dogru_indeks": 1,
+      "aciklama": "'Kalp'teki 'l' incedir; yumuşamayla birlikte 'kalbi' biçiminde söylenir."
+    },
+    {
+      "id": "tst-030",
+      "kategori": "ince-l",
+      "soru": "'Hayal' sözcüğünün çoğul biçimi hangisidir?",
+      "secenekler": ["hayallar", "hayaller", "hayalı", "hayala"],
+      "dogru_indeks": 1,
+      "aciklama": "İnce 'l' nedeniyle 'hayaller', 'hayali' biçiminde ek alır."
+    },
+    {
+      "id": "tst-031",
+      "kategori": "ince-l",
+      "soru": "'Sembol' sözcüğü hangi eki alır?",
+      "secenekler": ["sembolu", "sembolü", "sembola", "sembollar"],
+      "dogru_indeks": 1,
+      "aciklama": "İnce 'l' taşıyan 'sembol', 'sembolü' ve 'semboller' biçiminde çekimlenir."
+    },
+    {
+      "id": "tst-032",
+      "kategori": "ince-l",
+      "soru": "'Usul' sözcüğünün doğru eklenmiş biçimi hangisidir?",
+      "secenekler": ["usulu", "usulü", "usula", "usulları"],
+      "dogru_indeks": 1,
+      "aciklama": "TDK'ye göre 'usul' ince 'l' taşır: usulü, usulüne uygun."
+    },
+    {
+      "id": "tst-033",
+      "kategori": "ince-l",
+      "soru": "'Petrol' sözcüğünün doğru eklenmiş biçimi hangisidir?",
+      "secenekler": ["petrolu", "petrolü", "petrola", "petrollar"],
+      "dogru_indeks": 1,
+      "aciklama": "İnce 'l' nedeniyle 'petrolü', 'petroller' doğrudur."
+    },
+    {
+      "id": "tst-034",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Kazanç' anlamındaki sözcük aşağıdakilerden hangisidir?",
+      "secenekler": ["kar", "kâr", "karr", "kır"],
+      "dogru_indeks": 1,
+      "aciklama": "'kar' yağış; ince 'k' ile 'kâr' kazanç anlamına gelir."
+    },
+    {
+      "id": "tst-035",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Henüz, şu ana kadar' anlamında hangi sözcük kullanılır?",
+      "secenekler": ["hala", "hâlâ", "halâ", "hâla"],
+      "dogru_indeks": 1,
+      "aciklama": "'hala' babanın kız kardeşi; 'hâlâ' ise henüz demektir ve her iki 'a' uzun/ince tınılıdır."
+    },
+    {
+      "id": "tst-036",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Askerî okul' tamlamasındaki 'askerî' sözcüğünde düzeltme işareti neden kullanılır?",
+      "secenekler": ["Yabancı özel ad olduğu için", "Nispet (aitlik) ekini belirtme/iyelik ekinden ayırmak için", "Uzun 'a' göstermek için", "Soru anlamı katmak için"],
+      "dogru_indeks": 1,
+      "aciklama": "Nispet eki olan '-î' (askerî, resmî, dinî), belirtme/iyelik '-i' ekinden düzeltme işaretiyle ayrılır."
+    },
+    {
+      "id": "tst-037",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "Hangi sözcükte ince 'k' veya ince 'g' söyleyişi aranır?",
+      "secenekler": ["karga", "gölge", "rüzgâr", "kapı"],
+      "dogru_indeks": 2,
+      "aciklama": "'Rüzgâr' sözcüğündeki 'g' ince okunur ([ɟ])."
+    },
+    {
+      "id": "tst-038",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Gelenek, alışkanlık' anlamındaki doğru yazım ve uzun ünlü hangisidir?",
+      "secenekler": ["adet", "âdet", "adêt", "adét"],
+      "dogru_indeks": 1,
+      "aciklama": "'adet' sayı; 'âdet' (uzun 'aa') gelenek demektir."
+    },
+    {
+      "id": "tst-039",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Dünya, evren' anlamına gelen sözcük hangisidir?",
+      "secenekler": ["alem", "âlem", "alêm", "alım"],
+      "dogru_indeks": 1,
+      "aciklama": "'alem' bayrak/simge; 'âlem' ise dünya, evren anlamına gelir."
+    },
+    {
+      "id": "tst-040",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "Aşağıdakilerden hangisi 'Onun fotoğrafı/portresi' anlamındadır?",
+      "secenekler": ["resmî", "resmi", "rêsmî", "rêsmı"],
+      "dogru_indeks": 1,
+      "aciklama": "İyelik eki alan biçim 'resmi'dir; kurum/devletle ilgili anlamında 'resmî' kullanılır."
+    },
+    {
+      "id": "tst-041",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Hikâye' sözcüğünün doğru sesletimi nasıl olmalıdır?",
+      "secenekler": ["hikaye (kalın k)", "hikâye (ince k ve hafif uzun a)", "hekaye", "hikye"],
+      "dogru_indeks": 1,
+      "aciklama": "TDK'ye göre 'hikâye'de 'k' ince ([c]) ve 'a' hafiftir/uzuncadır."
+    },
+    {
+      "id": "tst-042",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Tezgâh, dergâh, karargâh' sözcüklerinin ortak sesletim özelliği nedir?",
+      "secenekler": ["Hepsi sert 'ğ' taşır", "Hepsinde 'g' ince okunur", "Hepsi son hecede daralır", "Hepsi ilk heceden vurgulanır"],
+      "dogru_indeks": 1,
+      "aciklama": "Farsça '-gâh' kökenli bu sözcüklerde 'g' ön damakta ince okunur."
+    },
+    {
+      "id": "tst-043",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Danışma kurulu' anlamındaki sözcük hangisidir?",
+      "secenekler": ["şura", "şûra", "sura", "şüra"],
+      "dogru_indeks": 1,
+      "aciklama": "'şura' şu yer; 'şûra' ise danışma kurulu demektir."
+    },
+    {
+      "id": "tst-044",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Durum, vaziyet' anlamında hangisi kullanılır?",
+      "secenekler": ["hal", "hâl", "hâle", "hıl"],
+      "dogru_indeks": 1,
+      "aciklama": "'hal' pazar yeri; 'hâl' durum, vaziyet demektir."
+    },
+    {
+      "id": "tst-045",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Dâhi' sözcüğünün anlamı nedir?",
+      "secenekler": ["Bile, üstelik", "Olağanüstü zekâya sahip kimse", "Hızlı koşan", "Bilgi notu"],
+      "dogru_indeks": 1,
+      "aciklama": "'dahi' (bağlaç) bile/üstelik; 'dâhi' (uzun 'aa') üstün zekâlı kişi demektir."
+    },
+    {
+      "id": "tst-046",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Mahkûm' ve 'sükût' sözcüklerinde 'k' harfi nasıl söylenir?",
+      "secenekler": ["Kalın ve kısa", "İnce ve uzunca 'u' ile", "Hırıltılı 'h' gibi", "Yutularak"],
+      "dogru_indeks": 1,
+      "aciklama": "Düzeltme işareti (`û`) önceki 'k' ünsüzünün ince okunmasını sağlar."
+    },
+    {
+      "id": "tst-047",
+      "kategori": "sapka-ve-uzun-unlu",
+      "soru": "'Şair, memur, malum' sözcüklerinde hangi ünlü özelliği vardır?",
+      "secenekler": ["Daralma", "İlk hecede uzun ünlü", "İkiz ünsüz", "Ulama"],
+      "dogru_indeks": 1,
+      "aciklama": "Alıntı kökenli bu sözcüklerde ilk ünlü uzun söylenir: şaair, meemur, maalum."
+    },
+    {
+      "id": "tst-048",
+      "kategori": "kisaltmalar",
+      "soru": "'TDK' kısaltmasına getirilen ekin doğru yazımı ve okunuşu hangisidir?",
+      "secenekler": ["TDK'nın (TeDeKa'nın)", "TDK'nin (TeDeKe'nin)", "TDK'un", "TDK'dan"],
+      "dogru_indeks": 1,
+      "aciklama": "Türkçede 'ka' sesi yoktur; harf 'ke' okunduğu için doğru biçim 'TDK'nin'dir."
+    },
+    {
+      "id": "tst-049",
+      "kategori": "kisaltmalar",
+      "soru": "'THY' kısaltmasına gelen ek hangisidir?",
+      "secenekler": ["THY'na", "THY'ye", "THY'ya", "THY'ne"],
+      "dogru_indeks": 1,
+      "aciklama": "Son harf 'ye' diye okunduğu için doğru biçim 'THY'ye'dir."
+    },
+    {
+      "id": "tst-050",
+      "kategori": "kisaltmalar",
+      "soru": "'TSK' kısaltması nasıl okunur?",
+      "secenekler": ["Te-Se-Ka", "Te-Se-Ke", "Tı-Sı-Kı", "Tesk"],
+      "dogru_indeks": 1,
+      "aciklama": "Büyük harfli kısaltmada 'K' harfi 'ke' okunur: TSK'nin."
+    },
+    {
+      "id": "tst-051",
+      "kategori": "kisaltmalar",
+      "soru": "'TRT'ye getirilen doğru ek hangisidir?",
+      "secenekler": ["TRT'ya", "TRT'ye", "TRT'e", "TRT'da"],
+      "dogru_indeks": 1,
+      "aciklama": "'Te-Re-Te' okunuşuna göre 'TRT'ye' ve 'TRT'den' biçimleri doğrudur."
+    },
+    {
+      "id": "tst-052",
+      "kategori": "kisaltmalar",
+      "soru": "'TÜBİTAK' gibi kelime gibi okunan kısaltmalarda ek neye göre getirilir?",
+      "secenekler": ["Son harfin tek başına adına göre", "Kısaltmanın okunuşuna göre", "Açılımın son sözcüğüne göre", "Her zaman ince ünlüyle"],
+      "dogru_indeks": 1,
+      "aciklama": "Kelime gibi okunan büyük harfli kısaltmalarda ek okunuşa göre gelir: TÜBİTAK'ın, ASELSAN'a."
+    },
+    {
+      "id": "tst-053",
+      "kategori": "kisaltmalar",
+      "soru": "TDK kuralına göre 'ÇUKOBİRLİK'e' sözcüğü sesli okumada nasıl söylenir?",
+      "secenekler": ["Çukobirlik'e (sert k)", "Çukobirliğe (yumuşama ile)", "Çukobirlikye", "Çukobirli'e"],
+      "dogru_indeks": 1,
+      "aciklama": "Yazımda 'ÇUKOBİRLİK'e' korunur; ancak söyleyişte ünsüz yumuşaması uygulanır (Çukobirliğe)."
+    },
+    {
+      "id": "tst-054",
+      "kategori": "kisaltmalar",
+      "soru": "'KDV' kısaltmasının doğru eklenmiş hâli hangisidir?",
+      "secenekler": ["KDV'yı", "KDV'yi", "KDV'i", "KDV'u"],
+      "dogru_indeks": 1,
+      "aciklama": "'Ke-De-Ve' okunuşu nedeniyle 'KDV'yi' doğrudur."
+    },
+    {
+      "id": "tst-055",
+      "kategori": "kisaltmalar",
+      "soru": "'TBMM' kısaltması sesli okumada nasıl okunur?",
+      "secenekler": ["Tebememe", "Te-Be-Me-Me", "Tabamama", "Tbmm"],
+      "dogru_indeks": 1,
+      "aciklama": "Harf harf açık ve net okunur: 'TBMM'ye'."
+    },
+    {
+      "id": "tst-056",
+      "kategori": "kisaltmalar",
+      "soru": "'ODTÜ' kısaltmasına gelen doğru ek hangisidir?",
+      "secenekler": ["ODTÜ'ye", "ODTÜ'ya", "ODTÜ'ü", "ODTÜ'nın"],
+      "dogru_indeks": 0,
+      "aciklama": "Kelime gibi 'Odtü' okunduğu için 'ODTÜ'ye', 'ODTÜ'nün' kullanılır."
+    },
+    {
+      "id": "tst-057",
+      "kategori": "kisaltmalar",
+      "soru": "'kg' (kilogram) kısaltmasına gelen ek neye göre belirlenir?",
+      "secenekler": ["Harf adına (k-g)", "Sözcüğün açılımına (kilogram)", "Her zaman kalın 'a'", "İnce 'e'"],
+      "dogru_indeks": 1,
+      "aciklama": "Küçük harfli ve ölçü birimi kısaltmalarında ek sözcüğün açılımına göre gelir: kg'dan (kilogramdan)."
+    },
+    {
+      "id": "tst-058",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "Aşağıdaki öbeklerden hangisinde ulama yapılabilir?",
+      "secenekler": ["Ali, okula gitti.", "Dün akşam geldim.", "Bu elma taze.", "Kapı açık kaldı."],
+      "dogru_indeks": 1,
+      "aciklama": "Ünsüzle bitip ünlüyle başlayan ve arada noktalama durağı olmayan 'dün akşam' ulanır (dü-nak-şam)."
+    },
+    {
+      "id": "tst-059",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "Noktalama işareti (ör. virgül) bulunan iki sözcük arasında ulama yapılır mı?",
+      "secenekler": ["Evet, her zaman", "Hayır, durak ulamayı engeller", "Yalnız şiirde", "Yalnız hızlı okurken"],
+      "dogru_indeks": 1,
+      "aciklama": "Anlam durağı ve noktalama her zaman ulamanın önündedir."
+    },
+    {
+      "id": "tst-060",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "Standart Türkçede çoğu sözcüğün doğal vurgusu hangi hecededir?",
+      "secenekler": ["İlk hecede", "Orta hecede", "Son hecede", "Her hecede eşit"],
+      "dogru_indeks": 2,
+      "aciklama": "Yer adları, pekiştirmeler, olumsuzluk ve bazı ekler dışında sözcük vurgusu genellikle sondadır."
+    },
+    {
+      "id": "tst-061",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "'Torbalı' (yer adı) ile 'torbalı' (sıfat) arasındaki fark nasıl gösterilir?",
+      "secenekler": ["Yer adında vurgu ilk hecededir", "Yer adında 'r' düşer", "Sıfatta vurgu ilk hecededir", "İkisi aynı vurgulanır"],
+      "dogru_indeks": 0,
+      "aciklama": "Yer adı 'TOR-ba-lı' [ˈtoɾbaɫɯ], sıfat 'tor-ba-LI' [toɾbaˈɫɯ] şeklinde vurgulanır."
+    },
+    {
+      "id": "tst-062",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "Dengeli ve anlaşılır bir sunum hızı yaklaşık kaç kelime/dakikadır?",
+      "secenekler": ["60–80", "120–140", "190–220", "240+"],
+      "dogru_indeks": 1,
+      "aciklama": "120–140 kelime/dk bandı, boğumlamanın bozulmadığı doğal anlatım aralığıdır."
+    },
+    {
+      "id": "tst-063",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "'Bugün okula GİTMİYORUM' cümlesinde olumsuzluk eki vurguyu nereye çeker?",
+      "secenekler": ["En son heceye", "Olumsuzluk ekinden önceki heceye", "Cümlenin ilk sözcüğüne", "Sadece fiil kökünün sonuna"],
+      "dogru_indeks": 1,
+      "aciklama": "Türkçede olumsuzluk eki ('-ma/-me') vurguyu genellikle kendinden önceki heceye çeker: GİT-mi-yo-rum."
+    },
+    {
+      "id": "tst-064",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "'Ordu' (şehir) ile 'ordu' (askerî birlik) karşılaştırmasında hangisi doğrudur?",
+      "secenekler": ["Şehir: OR-du; birlik: or-DU", "Şehir: or-DU; birlik: OR-du", "İkisi de son hecede vurgulanır", "İkisi de vurgusuzdur"],
+      "dogru_indeks": 0,
+      "aciklama": "Yer adı olan 'ORdu' ilk heceden, cins ad olan 'orDU' son heceden vurgulanır."
+    },
+    {
+      "id": "tst-065",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "'Masmavi' gibi pekiştirmeli sözcüklerde vurgu hangi hecededir?",
+      "secenekler": ["İlk hecede (MAS-mavi)", "İkinci hecede", "Son hecede", "Vurgusuzdur"],
+      "dogru_indeks": 0,
+      "aciklama": "Pekiştirme önekleri ('mas-', 'kıp-', 'ter-') vurguyu ilk heceye çeker."
+    },
+    {
+      "id": "tst-066",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "Soru eki 'mı/mi' vurguyu hangi heceye taşır?",
+      "secenekler": ["Soru ekinin kendisine", "Kendisinden hemen önceki heceye", "Cümlenin en başına", "Her zaman en sona"],
+      "dogru_indeks": 1,
+      "aciklama": "Türkçede soru eki vurguyu kendinden önceki heceye çeker: 'geldin Mİ' değil 'gelDİN mi?'."
+    },
+    {
+      "id": "tst-067",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "Diksiyon çalışmalarında durak işaretlerinde '/' ve '//' genellikle neyi ifade eder?",
+      "secenekler": ["Hızlanma ve yavaşlama", "Kısa anlam durağı ve uzun düşünce durağı", "Ses yükseltme ve fısıltı", "Ulama ve yumuşatma"],
+      "dogru_indeks": 1,
+      "aciklama": "'/' yaklaşık yarım saniyelik kısa anlam durağını, '//' ise 1–1,5 saniyelik uzun durağı gösterir."
+    },
+    {
+      "id": "tst-068",
+      "kategori": "vurgu-ve-ulama",
+      "soru": "'İSTANBUL', 'ANKARA', 'İZMİR' gibi yer adlarında yaygın vurgu eğilimi nasıldır?",
+      "secenekler": ["Genellikle son hece dışındaki (ilk veya ortadaki) hece", "Mutlaka son hece", "Vurgusuz okunuş", "Her hece uzatılır"],
+      "dogru_indeks": 0,
+      "aciklama": "Türkçede pek çok yer adı sondan değil ilk/orta heceden vurgulanır: AN-ka-ra, İs-TAN-bul, İZ-mir."
+    },
+    {
+      "id": "tst-069",
+      "kategori": "konusma-kusurlari",
+      "soru": "'Galatasaray → gassaray' veya 'bir şey → bişey' dönüşümü hangi kusur kategorisidir?",
+      "secenekler": ["Artma (ses türemesi)", "Atlama (ses yutma)", "Değiştirme (göçüşme)", "Pelteklik"],
+      "dogru_indeks": 1,
+      "aciklama": "Hızlı konuşurken ünlü veya ünsüz düşürülmesine atlama (ses yutma) denir."
+    },
+    {
+      "id": "tst-070",
+      "kategori": "konusma-kusurlari",
+      "soru": "'Eşofman → eşortman' ve 'spor → ıspor' hatalarının ortak adı nedir?",
+      "secenekler": ["Atlama", "Artma (ses türemesi)", "Daralma", "Ulama"],
+      "dogru_indeks": 1,
+      "aciklama": "Sözcüğe aslında bulunmayan bir sesin eklenmesi artma (ses türemesi) hatasıdır."
+    },
+    {
+      "id": "tst-071",
+      "kategori": "konusma-kusurlari",
+      "soru": "'Kirpik → kiprik' ve 'risk → riks' hataları hangi başlıkta incelenir?",
+      "secenekler": ["Gevşeklik", "Değiştirme (göçüşme)", "Sert ğ", "Dolgu ses"],
+      "dogru_indeks": 1,
+      "aciklama": "Yan yana iki sesin yer değiştirmesi değiştirme (göçüşme / metatez) olarak adlandırılır."
+    },
+    {
+      "id": "tst-072",
+      "kategori": "konusma-kusurlari",
+      "soru": "'Başlayan → başlıyan' ve 'yürüyen → yüriyen' biçimleri hangi hatadır?",
+      "secenekler": ["Ölçüsüz ünlü daralması", "Artma", "Göçüşme", "Sigmatizm"],
+      "dogru_indeks": 0,
+      "aciklama": "Söyleyişte 'y' önünde gereksiz ünlü daralması standart anlatımda kusur sayılır."
+    },
+    {
+      "id": "tst-073",
+      "kategori": "konusma-kusurlari",
+      "soru": "Konuşurken 'eee, şey, yani' gibi dolgu sesleri azaltmanın en etkili yolu nedir?",
+      "secenekler": ["Daha hızlı konuşmak", "Düşünürken dudakları kapatıp 1 saniye sessiz durak bırakmak", "Fısıldamak", "Sürekli öksürmek"],
+      "dogru_indeks": 1,
+      "aciklama": "Sessiz durak hem dinleyiciye düşünme payı bırakır hem de konuşmacıyı özgüvenli gösterir."
+    },
+    {
+      "id": "tst-074",
+      "kategori": "konusma-kusurlari",
+      "soru": "Standart Türkçede 'değil' sözcüğünün doğru sesletimi hangisine en yakındır?",
+      "secenekler": ["Sert gırtlak sürtünmeli 'değil'", "'diil'", "Hafif 'y' geçişiyle 'deyil'", "'dekıl'"],
+      "dogru_indeks": 2,
+      "aciklama": "İki ince ünlü arasındaki 'ğ' sertleşmez; doğal ve hafif bir 'y' geçişi kurar (deyil)."
+    },
+    {
+      "id": "tst-075",
+      "kategori": "konusma-kusurlari",
+      "soru": "Ses sağlığı açısından aşağıdakilerden hangisi YANLIŞ bir alışkanlıktır?",
+      "secenekler": ["Oda sıcaklığında su içmek", "Ses yorulduğunda fısıldayarak uzun süre çalışmak", "Boğazı zorlamadan esnemek", "Ağrı olduğunda egzersizi durdurmak"],
+      "dogru_indeks": 1,
+      "aciklama": "Fısıldamak ses tellerini gergin tuttuğu için çoğu zaman sesi daha çok yorar."
+    },
+    {
+      "id": "tst-076",
+      "kategori": "konusma-kusurlari",
+      "soru": "'S/z' seslerinde ıslıklama (sigmatizm) veya kalıcı 'r' söyleyememe durumunda en doğru adım nedir?",
+      "secenekler": ["Ağza çakıl taşı koyup saatlerce tekerleme okumak", "Dil ve konuşma terapistinden değerlendirme almak", "Daha yüksek sesle bağırmak", "Fısıldayarak çalışmak"],
+      "dogru_indeks": 1,
+      "aciklama": "Yapısal ya da kalıcı artikülasyon güçlüklerinde profesyonel terapi en güvenli ve etkili yoldur."
+    },
+    {
+      "id": "tst-077",
+      "kategori": "konusma-kusurlari",
+      "soru": "'FıStıKÇı ŞaHaP' kalıbı hangi ünsüz grubunu hatırlatır?",
+      "secenekler": ["Genizsi ünsüzleri", "Ötümsüz (sert) ünsüzleri", "Yuvarlak ünlüleri", "İnce 'l' alan sözcükleri"],
+      "dogru_indeks": 1,
+      "aciklama": "f, s, t, k, ç, ş, h, p ses telleri titreşmeden çıkarılan ötümsüz (sert) ünsüzlerdir."
+    },
+    {
+      "id": "tst-078",
+      "kategori": "konusma-kusurlari",
+      "soru": "Diyafram nefesinde en belirgin fiziksel işaret hangisidir?",
+      "secenekler": ["Omuzların hızla yükselmesi", "Alt kaburgaların ve karnın genişlemesi", "Göğüs kafesinin sıkışması", "Sesli ağız nefesi alınması"],
+      "dogru_indeks": 1,
+      "aciklama": "Doğru diyafram solunumunda omuzlar sabit kalır; karın ve alt kaburgalar yana/öne genişler."
+    },
+    {
+      "id": "tst-079",
+      "kategori": "konusma-kusurlari",
+      "soru": "'Gaste, filcan, şemşiye' söyleyişleri hangi hata türüne örnektir?",
+      "secenekler": ["Yuvarlama / aşınma", "Ulama", "Uzun ünlü", "Nispet eki"],
+      "dogru_indeks": 0,
+      "aciklama": "Doğru biçimler: gazete, fincan ve şemsiye."
+    },
+    {
+      "id": "tst-080",
+      "kategori": "konusma-kusurlari",
+      "soru": "Aşırı açık ve yayvan 'ä' ('bän, gäl, sän') söyleyişini düzeltmek için ne yapılır?",
+      "secenekler": ["Ağzı hiç açmadan konuşmak", "Kapalıya yakın 'e' (gece, beş) ile açık 'e' (ders, geç) dengesini çalışmak", "Tüm 'e' seslerini 'i' yapmak", "Daha hızlı okumak"],
+      "dogru_indeks": 1,
+      "aciklama": "Standart Türkçede 'e' aşırı yayvan 'ä' yerine bağlama göre dengeli iki ton arasında söylenir."
+    }
+  ]
+}

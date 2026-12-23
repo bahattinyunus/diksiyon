@@ -1,0 +1,110 @@
+{
+  "guncelleme": "2026-12-23",
+  "toplam_kayit": 571,
+  "veri_setleri": {
+    "tekerlemeler.json": {
+      "surum": "3.0",
+      "kayit_sayisi": 160,
+      "dagilim_alani": "grup",
+      "dagilim": {
+        "b-p-m": 10,
+        "c-c": 10,
+        "d-t": 10,
+        "f-v": 10,
+        "h": 10,
+        "ince-k-g": 10,
+        "j-z": 10,
+        "k-g-r": 10,
+        "l": 10,
+        "n-m-y": 10,
+        "r": 10,
+        "s-s": 10,
+        "ulama-durak": 10,
+        "unlu": 10,
+        "uzun": 10,
+        "yumusak-g": 10
+      },
+      "zorluk_dagilimi": {
+        "ileri": 48,
+        "kolay": 50,
+        "orta": 62
+      },
+      "tur_dagilimi": {
+        "calisma-cumlesi": 112,
+        "geleneksel": 48
+      }
+    },
+    "telaffuz_sozlugu.json": {
+      "surum": "1.0",
+      "kayit_sayisi": 230,
+      "dagilim_alani": "kategori",
+      "dagilim": {
+        "daralma-ve-ek": 20,
+        "ince-l": 45,
+        "kisaltmalar": 20,
+        "uzun-unlu-ve-sapka": 50,
+        "yanlis-soyleyis": 75,
+        "yer-adi-vurgusu": 20
+      },
+      "zenginlestirme_ozeti": {
+        "toplam_kayit": 230,
+        "tdk_eslesen": 226,
+        "wiktionary_ipa": 119,
+        "kural_tabanli_ipa": 111
+      }
+    },
+    "okuma_metinleri.json": {
+      "surum": "1.0",
+      "kayit_sayisi": 24,
+      "dagilim_alani": "tur",
+      "dagilim": {
+        "belgesel": 4,
+        "diyalog": 4,
+        "haber": 4,
+        "ses-odakli": 4,
+        "siir": 4,
+        "sunum": 4
+      }
+    },
+    "kamu_mali_antoloji.json": {
+      "surum": "1.0",
+      "kayit_sayisi": 29,
+      "dagilim_alani": "tur",
+      "dagilim": {
+        "duzyazi": 3,
+        "siir": 26
+      }
+    },
+    "egzersizler.json": {
+      "surum": "1.0",
+      "kayit_sayisi": 48,
+      "dagilim_alani": "kategori",
+      "dagilim": {
+        "cene-dudak-dil": 8,
+        "hitabet-sahne": 8,
+        "isinma": 8,
+        "nefes": 8,
+        "rezonans": 8,
+        "vurgu-tonlama": 8
+      }
+    },
+    "diksiyon_testi.json": {
+      "surum": "1.0",
+      "kayit_sayisi": 80,
+      "dagilim_alani": "kategori",
+      "dagilim": {
+        "ince-l": 13,
+        "kisaltmalar": 10,
+        "konusma-kusurlari": 12,
+        "sapka-ve-uzun-unlu": 14,
+        "telaffuz": 20,
+        "vurgu-ve-ulama": 11
+      }
+    }
+  },
+  "canli_kaynaklar": [
+    "TDK Güncel Türkçe Sözlük API (https://sozluk.gov.tr/gts)",
+    "English Wiktionary API (https://en.wiktionary.org/w/api.php)",
+    "Türkçe Vikikaynak API (https://tr.wikisource.org/w/api.php)"
+  ]
+}

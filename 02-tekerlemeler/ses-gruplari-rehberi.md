@@ -1,13 +1,13 @@
 # Tekerleme Ses Grupları Rehberi
 
-Tekerlemeler hız yarışı değil, **kas hafızası** ve **temiz geçiş** çalışmasıdır. Tüm kayıtlar [`veri/tekerlemeler.json`](../veri/tekerlemeler.json) dosyasında grup, tür, odak ve yaygın hata bilgisiyle tutulur.
+Tekerlemeler hız yarışı değil, **kas hafızası** ve **temiz geçiş** çalışmasıdır. Tüm **160 kayıt** (16 ses grubu, 3 zorluk düzeyi) [`veri/tekerlemeler.json`](../veri/tekerlemeler.json) dosyasında grup, tür, odak ve yaygın hata bilgisiyle tutulur.
 
 ```bash
 # Tüm grupları ve kayıt sayılarını gör
 python araclar/pratik_sayaci.py gruplar
 
 # Bir gruptan rastgele 2 kayıt getir
-python araclar/pratik_sayaci.py tekerleme --grup yumusak-g --adet 2
+python araclar/pratik_sayaci.py tekerleme --grup ince-k-g --adet 2
 ```
 
 ## 3 Geçiş Kuralı
@@ -18,7 +18,7 @@ python araclar/pratik_sayaci.py tekerleme --grup yumusak-g --adet 2
 
 > Hız yalnızca üç geçişte de hiçbir hece düşmediğinde artırılır. Hızlandığında bir ses kayboluyorsa bir önceki hıza geri dön.
 
-## Ses Grupları
+## 16 Ses Grubu (Her Grupta 10 Kayıt)
 
 | Grup | Sesler | Çıkış Yeri | Odak | Örnek |
 | :--- | :--- | :--- | :--- | :--- |
@@ -27,27 +27,31 @@ python araclar/pratik_sayaci.py tekerleme --grup yumusak-g --adet 2
 | `d-t` | d, t, n | Dil ucu–diş yuvası | Dil ucu atakları | *Dal tartar kartal kalkar...* |
 | `s-s` | s, ş, z | Diş yuvası / ön damak | `s` ve `ş` ayrımı | *Şu köşe yaz köşesi...* |
 | `c-c` | c, ç, j | Ön damak | `ç` netliği ve ince `k` | *Çatalca'da topal çoban...* |
+| `j-z` | j, z | Ön damak / diş yuvası | Ötümlü sürtünmeliler (`j`/`z`) | *Jale, garajın yakınındaki...* |
+| `n-m-y` | n, m, y | Geniz / ön damak | Geniz rezonansı ve yarı ünlü `y` | *Yeni yılın yağmurlu günlerinde...* |
 | `k-g-r` | k, g, r | Art damak / dil ucu | Art damak patlamalıları ve `r` | *Kırk kırık küp...* |
+| `ince-k-g` | ince k, g, `^` | Ön damak | Düzeltme işareti ve incelme | *Kâğıt üzerindeki hikâye...* |
 | `r` | r | Dil ucu | Hece sonu `r` ve abartısız titreşim | *Ressam Recep...* |
-| `l` | l (kalın/ince) | Diş yuvası / ön damak | Kalın ve ince `l` | *Alaca lale tarlasında...* |
+| `l` | l (kalın/ince) | Diş yuvası / ön damak | TDK standart ince/kalın `l` | *Protokolü kabul edilen kontrol...* |
 | `yumusak-g` | ğ | — | Ünlü uzaması ve `y` geçişi | *Yağmur yağarken dağa değil...* |
 | `h` | h | Gırtlak | `h` sesini düşürmeme | *Üç tunç tas has hoş haşhaş.* |
 | `unlu` | 8 ünlü | — | Çene açıklığı ve dudak yuvarlaklığı | *Ördek, ürkek, örtük...* |
 | `uzun` | Çok heceli sözcükler | — | Ek zincirlerinde hece yutmama | *Çekoslovakyalılaştıramadıklarımızdan mısınız?* |
+| `ulama-durak` | Ulama ve durak | — | Virgül durağı ve doğal bağlama | *Dün akşam evin önünde...* |
 
 ## Önerilen Çalışma Sırası
 
 ```mermaid
 flowchart LR
     A["unlu"] --> B["b-p-m / f-v"]
-    B --> C["d-t / l / r"]
-    C --> D["s-s / c-c"]
-    D --> E["k-g-r / h"]
+    B --> C["d-t / l / r / n-m-y"]
+    C --> D["s-s / c-c / j-z"]
+    D --> E["k-g-r / ince-k-g / h"]
     E --> F["yumusak-g"]
-    F --> G["uzun"]
+    F --> G["uzun / ulama-durak"]
 ```
 
-Ünlülerle başlamak çeneyi ve dudakları ısıtır; dudak sesleri en görünür ve kontrol edilebilir olanlardır; dil ucu, damak ve gırtlak sesleri giderek daha arka ve görünmez bölgelere ilerler. `ğ` ve uzun sözcükler en son, tüm sistem ısındıktan sonra çalışılır.
+Ünlülerle başlamak çeneyi ve dudakları ısıtır; dudak sesleri en görünür ve kontrol edilebilir olanlardır; dil ucu, damak ve gırtlak sesleri giderek daha arka ve görünmez bölgelere ilerler. `ğ`, uzun sözcükler ve ulama/durak geçişleri tüm sistem ısındıktan sonra çalışılır.
 
 ## Kendi Tekerlemeni Yazma
 
@@ -59,4 +63,4 @@ flowchart LR
 
 ---
 
-← [Ünlüler ve Ünsüzler](../01-artikulasyon/unluler-ve-unsuzler-rehberi.md) · İleri: [Vurgu, Ulama, Durak →](../03-vurgu-tonlama-durak/vurgu-ulama-durak-ezgi.md)
+← [TDK Telaffuz Rehberi](../01-artikulasyon/telaffuz-ve-tdk-rehberi.md) · İleri: [Vurgu, Ulama, Durak →](../03-vurgu-tonlama-durak/vurgu-ulama-durak-ezgi.md)

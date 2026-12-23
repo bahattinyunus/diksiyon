@@ -1,0 +1,726 @@
+{
+  "surum": "1.0",
+  "aciklama": "6 kategoride adım adım uygulanabilen 48 yapılandırılmış Türkçe diksiyon ve ses egzersizi",
+  "egzersizler": [
+    {
+      "id": "egz-01",
+      "baslik": "4-4-8 Diyafram Nefesi",
+      "kategori": "nefes",
+      "sure_sn": 120,
+      "zorluk": "kolay",
+      "hedef": "Omuzları kaldırmadan alt kaburga ve karın genişlemesini öğrenmek",
+      "adimlar": [
+        "Bir elini göğsüne, diğer elini karnının üstüne koy.",
+        "4 saniyede burundan sakin ve sessiz nefes al; yalnız alt elin öne çıksın.",
+        "Nefesi 4 saniye boğazını sıkmadan tut.",
+        "8 saniyede ince 'sss' sesiyle eşit şiddette ver; toplam 5 tur tekrarla."
+      ],
+      "dikkat_notu": "Baş dönmesi hissedersen tutma süresini 2 saniyeye düşür veya normal nefes al."
+    },
+    {
+      "id": "egz-02",
+      "baslik": "Kesintisiz 'sss' Nefes Ekonomisi",
+      "kategori": "nefes",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Uzun cümlelerde hava kaçağını azaltmak ve sabit basınç kurmak",
+      "adimlar": [
+        "Derin ama zorlanmamış bir diyafram nefesi al.",
+        "Dişlerin arasından tekdüze şiddette 'sss' vererek kronometreyi başlat.",
+        "Sesin titremeye başladığı anda dur ve süreyi not et.",
+        "İki tur daha tekrarla; hedef ilk denemeye göre daha pürüzsüz bir çizgidir."
+      ],
+      "dikkat_notu": "Son saniyelerde omuzları çökertme; bel çevresini geniş tutmaya çalış."
+    },
+    {
+      "id": "egz-03",
+      "baslik": "Kısa Nefes Tazeleme (Catch Breath)",
+      "kategori": "nefes",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Konuşma arası duraklarda sessiz ve hızlı hava alabilmek",
+      "adimlar": [
+        "Bir paragrafı her virgülde '/' ve noktada '//' olacak biçimde işaretle.",
+        "Her '/' işaretinde 0,5 saniyede sessizce yarım nefes al.",
+        "Nefes alırken dudaklarını açıp 'hıh' sesi çıkarmamaya dikkat et.",
+        "Paragrafı iki kez kaydet ve nefes seslerini kontrol et."
+      ],
+      "dikkat_notu": "Mikrofon önünde gürültülü nefes alışlar dinleyiciyi yorar."
+    },
+    {
+      "id": "egz-04",
+      "baslik": "Aşamalı Nefes Verme (4-2-12)",
+      "kategori": "nefes",
+      "sure_sn": 120,
+      "zorluk": "ileri",
+      "hedef": "Diyafram destekli uzun soluk kapasitesini geliştirmek",
+      "adimlar": [
+        "4 saniyede burundan rahatça nefes al.",
+        "2 saniye gövdeyi açık tutarak bekle.",
+        "12 saniyede 'fff' sesiyle sabit ve sakin biçimde ver.",
+        "4 tur boyunca nefes bitmeden durup bir sonraki tura geç."
+      ],
+      "dikkat_notu": "Nefesi sonuna kadar sıkıp boğazı kapatma."
+    },
+    {
+      "id": "egz-05",
+      "baslik": "Kesik Diyafram Atışı (Staccato 'ş-ş-ş')",
+      "kategori": "nefes",
+      "sure_sn": 60,
+      "zorluk": "orta",
+      "hedef": "Diyafram kasının çevik tepkisini hissetmek",
+      "adimlar": [
+        "Elini göbeğinin hemen üzerine koy.",
+        "Kısa ve net 'ş! ş! ş! ş!' vuruşlarıyla havayı dört kez it.",
+        "Her vuruşta karnın içeri doğru hafifçe hareket ettiğini gözlemle.",
+        "Aralarda 3 saniye dinlenerek 5 set uygula."
+      ],
+      "dikkat_notu": "Göğüs kafesini yukarı zıplatma; hareket karın ve alt kaburgada kalmalı."
+    },
+    {
+      "id": "egz-06",
+      "baslik": "Kitap Ağırlığıyla Sırtüstü Solunum",
+      "kategori": "nefes",
+      "sure_sn": 180,
+      "zorluk": "kolay",
+      "hedef": "Doğal diyafram hareketini yerçekimi yardımıyla fark etmek",
+      "adimlar": [
+        "Düz bir zemine sırtüstü uzanıp dizlerini bük.",
+        "Göbeğinin üstüne ince bir kitap koy.",
+        "Nefes aldığında kitabın yükseldiğini, verdiğinde indiğini izle.",
+        "10 sakin soluk boyunca bu doğal hareketi tekrarla."
+      ],
+      "dikkat_notu": "Boynunu zorlama; gerekirse başının altına ince bir destek koy."
+    },
+    {
+      "id": "egz-07",
+      "baslik": "Tek Nefeste Sayı Sayma Merdiveni",
+      "kategori": "nefes",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Konuşma esnasında ses şiddetini düşürmeden nefes bölmeyi öğrenmek",
+      "adimlar": [
+        "Rahat bir diyafram nefesi al.",
+        "Orta tonda 'bir, iki, üç...' diye tane tane 15'e kadar say.",
+        "İkinci turda 20'ye, üçüncü turda zorlamadan 25'e çık.",
+        "Son sayının da ilk sayı kadar canlı duyulmasına dikkat et."
+      ],
+      "dikkat_notu": "Nefes bittiğinde fısıltıyla sayı zorlama; o noktada dur."
+    },
+    {
+      "id": "egz-08",
+      "baslik": "4-7-8 Sakinleştirici Sahne Öncesi Nefes",
+      "kategori": "nefes",
+      "sure_sn": 120,
+      "zorluk": "kolay",
+      "hedef": "Sunum veya mülakat öncesi nabzı ve sesi dengelemek",
+      "adimlar": [
+        "4 saniyede burundan sakin nefes al.",
+        "7 saniye omuzlar gevşek biçimde tut.",
+        "8 saniyede ağızdan yumuşak 'hıı' veya 'sss' ile boşalt.",
+        "4 tur sonra omuzlarını yavaşça indir ve ilk cümleni söyle."
+      ],
+      "dikkat_notu": "7 saniye fazla gelirse 4-4-6 oranıyla uygula."
+    },
+    {
+      "id": "egz-09",
+      "baslik": "Esneme–İç Çekiş (Yumuşak Damak Açma)",
+      "kategori": "isinma",
+      "sure_sn": 60,
+      "zorluk": "kolay",
+      "hedef": "Boğaz ve gırtlak gerginliğini çözmek",
+      "adimlar": [
+        "Ağzını yumuşakça açıp yarım esneme başlat.",
+        "Yumuşak damağın yükseldiğini ve boğazın ferahladığını hisset.",
+        "Uzun ve gevşek bir 'haaa' iç çekişiyle nefesini boşalt.",
+        "5 kez sakin biçimde tekrarla."
+      ],
+      "dikkat_notu": "Sesi yüksekten değil, rahat orta perdeden bırak."
+    },
+    {
+      "id": "egz-10",
+      "baslik": "Dudak Titretme ('Brrrr')",
+      "kategori": "isinma",
+      "sure_sn": 75,
+      "zorluk": "kolay",
+      "hedef": "Ses tellerini yormadan nefes–ses koordinasyonunu ısıtmak",
+      "adimlar": [
+        "Dudaklarını gevşekçe kapat.",
+        "Hava üfleyerek sessizce 'brrrr' titretmesi başlat.",
+        "Ardından ses ekleyerek rahat bir tonda pes–tiz küçük dalgalar yap.",
+        "4–5 tekrar boyunca yanaklarını yumuşak tut."
+      ],
+      "dikkat_notu": "Dudaklar titremiyorsa işaret parmaklarınla ağız kenarlarını hafifçe destekle."
+    },
+    {
+      "id": "egz-11",
+      "baslik": "Dil Titretme ('Trrrr')",
+      "kategori": "isinma",
+      "sure_sn": 60,
+      "zorluk": "orta",
+      "hedef": "Dil ucunu 'r' ve diş yuvası sesleri için gevşetmek",
+      "adimlar": [
+        "Dil ucunu üst ön dişlerin arkasındaki diş yuvasına hafifçe yasla.",
+        "Sürekli nefesle kesintisiz 'trrrr' sesi çıkar.",
+        "Nefes şiddetini sabit tutarak 5–6 saniye sürdür.",
+        "Aralarda yutkunup gevşeterek 4 tur tekrarla."
+      ],
+      "dikkat_notu": "Dilini sertçe bastırırsan titreşim durur; hafif temas kur."
+    },
+    {
+      "id": "egz-12",
+      "baslik": "Boyun ve Omuz Gevşetme",
+      "kategori": "isinma",
+      "sure_sn": 90,
+      "zorluk": "kolay",
+      "hedef": "Konuşma sesini sıkıştıran üst gövde gerginliğini azaltmak",
+      "adimlar": [
+        "Omuzlarını kulaklarına doğru çek, 2 saniye tut ve nefes verirken bırak.",
+        "Omuzları 5 kez geriye doğru büyük dairelerle çevir.",
+        "Başını sağa ve sola çok yavaş yatırıp 5'er saniye bekle.",
+        "Çeneni hafifçe öne düşürüp göğüs kafesini serbest tut."
+      ],
+      "dikkat_notu": "Başını geriye doğru sertçe yuvarlama; hareket kontrollü olsun."
+    },
+    {
+      "id": "egz-13",
+      "baslik": "Pipetle Sesli Isınma (SOVT)",
+      "kategori": "isinma",
+      "sure_sn": 120,
+      "zorluk": "orta",
+      "hedef": "Ses tellerine minimum yük bindirerek tınıyı öne taşımak",
+      "adimlar": [
+        "Normal bir pipeti dudakların arasına gevşekçe al.",
+        "Pipetin içinden 'uuuu' benzeri hafif ve kesintisiz bir ses çıkar.",
+        "Rahat aralığında yavaşça yukarı ve aşağı süzül.",
+        "60–90 saniye sonunda pipeti çıkarıp 'merhaba' de ve ferahlığı fark et."
+      ],
+      "dikkat_notu": "Yanakların şişmesine izin verme; ses ince ve zahmetsiz çıksın."
+    },
+    {
+      "id": "egz-14",
+      "baslik": "Kısa Mırıldanma Sireni ('Mmm')",
+      "kategori": "isinma",
+      "sure_sn": 75,
+      "zorluk": "kolay",
+      "hedef": "Sabah sertleşmiş sesi nazikçe uyandırmak",
+      "adimlar": [
+        "Dudaklarını dişler hafif aralık olacak şekilde kapat.",
+        "Çiğneme hareketi yapar gibi gevşekçe 'mmm' sesi mırıldan.",
+        "Dudağında ve burnunun çevresinde hafif bir karıncalanma ara.",
+        "Yavaşça 'mmm-aaa', 'mmm-ooo' geçişleriyle açıl."
+      ],
+      "dikkat_notu": "Boğazında baskı oluşursa ses şiddetini düşür."
+    },
+    {
+      "id": "egz-15",
+      "baslik": "Yanak Şişirme ve Hava Yuvarlama",
+      "kategori": "isinma",
+      "sure_sn": 60,
+      "zorluk": "kolay",
+      "hedef": "Yanak ve dudak çevresi kaslarını esnetmek",
+      "adimlar": [
+        "Ağzını kapalı tutup her iki yanağını havayla doldur.",
+        "Havayı sağ yanağa, sonra sol yanağa 5 kez yavaşça taşı.",
+        "Ardından dudaklardan hafifçe boşaltıp yüzünü salla.",
+        "İkinci sette havayı üst ve alt dudağın içinde gezdir."
+      ],
+      "dikkat_notu": "Çene eklemini kilitleme; gözlerin rahat kalsın."
+    },
+    {
+      "id": "egz-16",
+      "baslik": "Aslan Esnemesi (Yüz ve Çene Açma)",
+      "kategori": "isinma",
+      "sure_sn": 45,
+      "zorluk": "kolay",
+      "hedef": "Kayıt öncesi yüz mimiklerini ve ağız boşluğunu uyandırmak",
+      "adimlar": [
+        "Yüzünü 3 saniye hafifçe sıkıp merkeze topla.",
+        "Sonra gözlerini aç, çeneni yumuşakça düşür ve dilini hafifçe çıkar.",
+        "Gevşek bir 'haaa' ile gerginliği bırak.",
+        "3 kez uygulayıp yüzünü nötr konuma getir."
+      ],
+      "dikkat_notu": "Aşırı germe yapma; ağrı hissedersen hareketi küçült."
+    },
+    {
+      "id": "egz-17",
+      "baslik": "'İ–U' Dudak Çevikliği",
+      "kategori": "cene-dudak-dil",
+      "sure_sn": 60,
+      "zorluk": "kolay",
+      "hedef": "Düz ve yuvarlak ünlüler arasında dudak esnekliğini artırmak",
+      "adimlar": [
+        "Ayna karşısında dudaklarını geniş 'i' konumuna getir.",
+        "Ardından iyice öne uzatarak dar yuvarlak 'u' konumuna geç.",
+        "10 kez yavaş, 10 kez orta tempoda 'i–u–i–u' tekrarla.",
+        "Çeneyi sabit tutarak yalnız dudak kaslarını çalıştır."
+      ],
+      "dikkat_notu": "'u' sesinde dudak kenarları merkeze doğru toplanmalı."
+    },
+    {
+      "id": "egz-18",
+      "baslik": "'Ma-Me-Mı-Mi-Mo-Mö-Mu-Mü' Çene Açıklığı",
+      "kategori": "cene-dudak-dil",
+      "sure_sn": 75,
+      "zorluk": "kolay",
+      "hedef": "8 Türk ünlüsünün çene ve dudak açıklığını netleştirmek",
+      "adimlar": [
+        "Her hecede çift dudağı temiz kapatıp aç.",
+        "Sırasıyla 'ma, me, mı, mi, mo, mö, mu, mü' de.",
+        "Aynı diziyi 'ba', 'pa', 'va' ve 'fa' ünsüzleriyle de dene.",
+        "Yavaş başlayıp bozulma olmadan 3 tur tamamla."
+      ],
+      "dikkat_notu": "'ö' ve 'ü' hecelerinde dudaklar gevşeyip düzleşmemeli."
+    },
+    {
+      "id": "egz-19",
+      "baslik": "Dil Ucu 'Ta-Da-Na-La-Ra'",
+      "kategori": "cene-dudak-dil",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Diş yuvası ünsüzlerinde keskin ve eşit atak sağlamak",
+      "adimlar": [
+        "Alt çeneyi hafif aralık ve sabit tut.",
+        "'ta-da-na-la-ra' dizisini metronomla eşit ritimde oku.",
+        "Aynı diziyi 'e, ı, i, o, ö, u, ü' ünlüleriyle uygula.",
+        "Üçüncü turda her heceyi kaydedip 'r' ve 'l' netliğini dinle."
+      ],
+      "dikkat_notu": "Dil ucu dişlerin arasına fırlamamalı; diş yuvasında çalışmalı."
+    },
+    {
+      "id": "egz-20",
+      "baslik": "'Pa-Ta-Ka / Ba-Da-Ga' Üçlü Geçiş",
+      "kategori": "cene-dudak-dil",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Dudak, dil ucu ve art damak arasında hızlı geçiş kurmak",
+      "adimlar": [
+        "Yavaş hızda 'pa-ta-ka' dizisini 8 kez eşit vurguyla söyle.",
+        "Aynı ritimde 'ba-da-ga' dizisine geç.",
+        "Sonra sırayı tersine çevir: 'ka-ta-pa / ga-da-ba'.",
+        "Hiçbir hece düşmüyorsa hızı bir kademe artır."
+      ],
+      "dikkat_notu": "Art damaktaki 'k/g' hecelerini yutup yumuşatma."
+    },
+    {
+      "id": "egz-21",
+      "baslik": "Dil Çemberi ve Yanak İtme",
+      "kategori": "cene-dudak-dil",
+      "sure_sn": 60,
+      "zorluk": "kolay",
+      "hedef": "Dil gövdesini ve kökünü gevşetmek",
+      "adimlar": [
+        "Ağzın kapalıyken dil ucunu dişlerin ön yüzünde saat yönünde 5 kez döndür.",
+        "Ters yönde 5 kez daha tekrarla.",
+        "Dil ucunu sağ ve sol yanağın içine 3'er saniye bastır.",
+        "Bitirince çeneyi gevşetip rahat bir 'aa' çıkar."
+      ],
+      "dikkat_notu": "Dil kökünde ağrı hissedersen tur sayısını azalt."
+    },
+    {
+      "id": "egz-22",
+      "baslik": "Açık ve Kapalı 'e' Kontrastı",
+      "kategori": "cene-dudak-dil",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Yayvan 'ä' alışkanlığını dengeli 'e' tonuna taşımak",
+      "adimlar": [
+        "Kapalıya yakın 'e' listesini oku: gece, beş, kendi, yer, el.",
+        "Daha açık 'e' listesini oku: ders, kel, geç, sen, erken.",
+        "Ardından 'gece ders, beş genç, kendi erken' ikililerini kaydet.",
+        "Kaydı dinleyip aşırı yayvan tınıları işaretle."
+      ],
+      "dikkat_notu": "Aşırı kapalı ya da aşırı yayvan yerine doğal İstanbul Türkçesi dengesi ara."
+    },
+    {
+      "id": "egz-23",
+      "baslik": "Kalın ve İnce 'l' Matrisi",
+      "kategori": "cene-dudak-dil",
+      "sure_sn": 90,
+      "zorluk": "ileri",
+      "hedef": "TDK standart ince 'l' sözcüklerinde ek ve tını tutarlılığı",
+      "adimlar": [
+        "Kalın 'l' çiftlerini oku: kol, bol, sal, yol, mal.",
+        "İnce 'l' listesini oku: alkolü, kontrolü, protokolü, rolü, kabulü.",
+        "İki listeyi sırayla arka arkaya karşılaştırarak kaydet.",
+        "İnce 'l'de dil ucunun biraz daha öne ve yukarı gittiğini hisset."
+      ],
+      "dikkat_notu": "Alıntı sözcüklerde 'alkolu' değil 'alkolü' biçimini pekiştir."
+    },
+    {
+      "id": "egz-24",
+      "baslik": "Kısa ve Güvenli Çene Gevşetme (Kalem Alternatifi)",
+      "kategori": "cene-dudak-dil",
+      "sure_sn": 90,
+      "zorluk": "ileri",
+      "hedef": "Çene eklemini zorlamadan dudak ve dil hareketini belirginleştirmek",
+      "adimlar": [
+        "İki parmağını kulak önündeki çene eklemine hafifçe koy.",
+        "Ağzını açıp kapatırken iki yanın eşit hareket ettiğini kontrol et.",
+        "Kalem kullanmadan dudaklarını ve dilini abartılı çalıştırarak bir tekerlemeyi yavaş oku.",
+        "Ardından aynı cümleyi doğal açıklıkta tekrar oku ve farkı kaydet."
+      ],
+      "dikkat_notu": "Çene ekleminde ağrı, tıklama veya kilitlenme olursa dur; kalem ısırma zorunlu değildir."
+    },
+    {
+      "id": "egz-25",
+      "baslik": "Göğüs ve Maske Rezonansı ('M–N–A')",
+      "kategori": "rezonans",
+      "sure_sn": 90,
+      "zorluk": "kolay",
+      "hedef": "Sesin boğaza gömülmesini önleyip öne taşımak",
+      "adimlar": [
+        "Bir elini göğüs kemiğinin üstüne koy.",
+        "Rahat perdeden 'mmm-nnn-aaa' diye kesintisiz bir akış kur.",
+        "'m'de dudaklarda, 'a'da hem göğüste hem ağız önünde titreşim ara.",
+        "5 tekrar boyunca boynunu gevşek bırak."
+      ],
+      "dikkat_notu": "Sesi yükseltmek için gırtlağını sıkma; rezonans hacimle değil odakla büyür."
+    },
+    {
+      "id": "egz-26",
+      "baslik": "Optimum Doğal Perde Bulma ('Mm-hmm')",
+      "kategori": "rezonans",
+      "sure_sn": 60,
+      "zorluk": "kolay",
+      "hedef": "Kişinin en az eforla konuştuğu doğal ses perdesini yakalamak",
+      "adimlar": [
+        "Biri seni onaylıyormuş gibi doğal bir 'mm-hmm' sesi çıkar.",
+        "İkinci hecedeki 'hmm' sesinin perdesinde 3 saniye kal.",
+        "O perdeden 'Merhaba, bugün hava çok güzel.' cümlesini oku.",
+        "Günlük konuşma tonunla karşılaştır."
+      ],
+      "dikkat_notu": "Sesi yapay biçimde kalınlaştırma; bu ses tellerini çabuk yorar."
+    },
+    {
+      "id": "egz-27",
+      "baslik": "İleri Ses Odaklama (Duvara Konuşma)",
+      "kategori": "rezonans",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Bağırmadan geniş mekânda duyulabilir ses projeksiyonu kazanmak",
+      "adimlar": [
+        "Karşındaki duvara 2 metre uzaklıkta dur.",
+        "Sesi önce burnunun ucuna, sonra duvarın önüne bırakıyormuş gibi kısa bir cümle oku.",
+        "Şiddeti artırmadan aynı netliği 4 metre uzaklıktaki hayalî dinleyiciye ulaştır.",
+        "Boğazında hiç baskı olmadığını kontrol et."
+      ],
+      "dikkat_notu": "Başını geriye veya yukarı kaldırma; çene yere paralel kalsın."
+    },
+    {
+      "id": "egz-28",
+      "baslik": "Genizsi Ses Kontrolü (Burun Kapatma Testi)",
+      "kategori": "rezonans",
+      "sure_sn": 60,
+      "zorluk": "orta",
+      "hedef": "Ünlülerin aşırı genizsileşmesini (nazaliteyi) fark etmek",
+      "adimlar": [
+        "'Baba, ada, kaya, sarı' gibi içinde 'm/n' olmayan bir cümleyi oku.",
+        "Aynı cümleyi burnunu iki parmağınla hafifçe kapatarak tekrar oku.",
+        "İki okuyuş arasında ses büyük ölçüde değişiyorsa hava burna kaçıyor demektir.",
+        "Yumuşak damağı esneme hissiyle yükselterek tekrar dene."
+      ],
+      "dikkat_notu": "Test yalnız farkındalık içindir; konuşma pratiğini burun kapalı sürdürme."
+    },
+    {
+      "id": "egz-29",
+      "baslik": "Sıcak ve Soğuk Tını Karşılaştırması",
+      "kategori": "rezonans",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Metin türüne göre ses rengini bilinçli ayarlamak",
+      "adimlar": [
+        "Kısa bir cümleyi önce gülümser gibi aydınlık bir tınıyla oku.",
+        "Ardından esner gibi daha koyu ve yuvarlak bir tınıyla oku.",
+        "Sonra haber, belgesel ve hikâye için orta-sıcak bir renk seç.",
+        "Üç kaydı art arda dinle."
+      ],
+      "dikkat_notu": "Aşırı koyu ton sesi boğabilir; anlaşılırlık her zaman öndedir."
+    },
+    {
+      "id": "egz-30",
+      "baslik": "Ağız Boşluğu Derinliği ('O–U–A' Köprüsü)",
+      "kategori": "rezonans",
+      "sure_sn": 75,
+      "zorluk": "orta",
+      "hedef": "Ünlülerin hacmini artırıp tiz ve cılız tınıyı dengelemek",
+      "adimlar": [
+        "Alt çeneyi serbestçe düşür ve dili altta tut.",
+        "Kesintisiz nefesle 'ooo–uuu–aaa' geçişini 5 kez tekrarla.",
+        "Her ünlüde ağız içi kubbesini geniş ve ferah tut.",
+        "Ardından 15 saniyelik bir belgesel cümlesini aynı ferahlıkla oku."
+      ],
+      "dikkat_notu": "Dili geriye çekip boğaza tıkama."
+    },
+    {
+      "id": "egz-31",
+      "baslik": "Kayıtta Ses Çeşitliliği (Dinamik Aralık)",
+      "kategori": "rezonans",
+      "sure_sn": 120,
+      "zorluk": "ileri",
+      "hedef": "Fısıltıdan güçlü anlatıma kontrollü şiddet geçişi yapmak",
+      "adimlar": [
+        "Aynı cümleyi 3 şiddet düzeyinde oku: 3/10 (sır verir gibi), 6/10 (normal sohbet), 8/10 (salon anlatımı).",
+        "Her üçünde de ünsüz netliğinin aynı kaldığını kontrol et.",
+        "Fısıltı değil, kısık ama ötümlü normal ses kullan.",
+        "Kaydı dinleyip nefes desteğini değerlendir."
+      ],
+      "dikkat_notu": "Kısık tonda hırıltıya (vocal fry) düşme."
+    },
+    {
+      "id": "egz-32",
+      "baslik": "Sabah ve Akşam Ses Hijyeni Kontrolü",
+      "kategori": "rezonans",
+      "sure_sn": 60,
+      "zorluk": "kolay",
+      "hedef": "Ses tellerini kuruluk ve aşırı kullanımdan korumak",
+      "adimlar": [
+        "Konuşma öncesi 1 bardak ılık ya da oda sıcaklığında su iç.",
+        "Boğaz temizlemek yerine hafifçe yutkun veya küçük bir yudum su al.",
+        "Uzun sunumdan sonra 10 dakika sessiz dinlenme planla.",
+        "Kısıklık 2 haftadan uzun sürerse KBB uzmanına başvur."
+      ],
+      "dikkat_notu": "Bu egzersiz tıbbi tanı veya tedavi yerine geçmez."
+    },
+    {
+      "id": "egz-33",
+      "baslik": "Tek Cümlede Beş Farklı Vurgu",
+      "kategori": "vurgu-tonlama",
+      "sure_sn": 90,
+      "zorluk": "kolay",
+      "hedef": "Vurgunun cümle anlamını nasıl değiştirdiğini deneyimlemek",
+      "adimlar": [
+        "'Ali yarın sabah Ankara'ya trenle gidecek.' cümlesini yaz.",
+        "Sırasıyla her turda yalnız bir sözcüğü vurgula: ALİ, YARIN, SABAH, ANKARA'YA, TRENLE.",
+        "Her okuyuşun yanıtladığı soruyu zihninde belirle (Kim? Ne zaman? Nereye? Nasıl?).",
+        "Abartılı bağırış yerine kısa durak ve net perde artışı kullan."
+      ],
+      "dikkat_notu": "Vurgu yalnız yüksek ses değildir; süre ve durak da vurgu yaratır."
+    },
+    {
+      "id": "egz-34",
+      "baslik": "Anlam Durağı İşaretleme ('/' ve '//')",
+      "kategori": "vurgu-tonlama",
+      "sure_sn": 120,
+      "zorluk": "orta",
+      "hedef": "Noktalama ötesinde anlam öbeklerine göre durak kurmak",
+      "adimlar": [
+        "100–150 kelimelik bir paragraf seç.",
+        "Kısa düşünce aralarına '/', cümle ve geçiş sonlarına '//' koy.",
+        "İlk okumada her '/' için yarım saniye, '//' için 1 saniye sessiz kal.",
+        "Durakları mekanik değil doğal nefes akışına göre sadeleştir."
+      ],
+      "dikkat_notu": "Sıfat ile ismin arasına gereksiz durak koyma."
+    },
+    {
+      "id": "egz-35",
+      "baslik": "Ulama ve Durak Ayrımı",
+      "kategori": "vurgu-tonlama",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Akıcı ulamayı korurken virgülde bağlamamayı öğrenmek",
+      "adimlar": [
+        "'Dün akşam evin önünde uzun uzun sohbet ettik.' cümlesini ulamayla akıcı oku.",
+        "'Ahmet, okula gitmeden önce erken uyanıp ışıkları açtı.' cümlesinde virgülde dur.",
+        "İkinci cümlede 'erken‿uyanıp' ve 'ışıkları‿açtı' kısımlarını bağla.",
+        "Kaydedip yapay kesik veya hatalı ulama olup olmadığını dinle."
+      ],
+      "dikkat_notu": "Noktalama veya anlam durağı her zaman ulamadan önceliklidir."
+    },
+    {
+      "id": "egz-36",
+      "baslik": "Monotonluktan Çıkış (3 Perde Okuması)",
+      "kategori": "vurgu-tonlama",
+      "sure_sn": 120,
+      "zorluk": "orta",
+      "hedef": "Tekdüze 'robotik' okumayı canlı ezgiye dönüştürmek",
+      "adimlar": [
+        "Kısa bir metni önce bilerek tamamen tekdüze oku.",
+        "Ardından bir çocuğa masal anlatır gibi canlı ve merak uyandıran tonla oku.",
+        "Üçüncü turda bu iki ucun dengeli ortasını bul.",
+        "Cümle sonlarında gereksiz yukarı çıkışlardan kaçın."
+      ],
+      "dikkat_notu": "Yapay spiker ezgisi yerine konuya uygun doğal dalgalanma hedefle."
+    },
+    {
+      "id": "egz-37",
+      "baslik": "Soru ve Bildirim Ezgisi Karşılaştırması",
+      "kategori": "vurgu-tonlama",
+      "sure_sn": 75,
+      "zorluk": "kolay",
+      "hedef": "Bildirim cümlelerini soru gibi bitirme alışkanlığını kırmak",
+      "adimlar": [
+        "Üç bildirim cümlesi yaz ve sonlarını net biçimde aşağı indirerek oku.",
+        "Aynı cümleleri soru hâline getirip sonlarını merakla hafifçe yükselt.",
+        "'Evet/hayır' soruları ile 'ne/nasıl/neden' sorularının farkını dinle.",
+        "Kendi sunum girişini bu açıdan kontrol et."
+      ],
+      "dikkat_notu": "Düz cümle sonundaki yükselen ton güvensizlik izlenimi yaratabilir."
+    },
+    {
+      "id": "egz-38",
+      "baslik": "120–130–145 Tempo Kalibrasyonu",
+      "kategori": "vurgu-tonlama",
+      "sure_sn": 180,
+      "zorluk": "ileri",
+      "hedef": "Farklı metin türlerine göre konuşma hızını bilinçli seçmek",
+      "adimlar": [
+        "Aynı 130 kelimelik metni teleprompter veya metronomla önce 115 k/dk hızında oku.",
+        "İkinci turda 130 k/dk dengeli bandında oku.",
+        "Üçüncü turda 145 k/dk enerjik haber bandında oku.",
+        "Üç kaydı dinleyip hangi hızda hecelerin en temiz çıktığını işaretle."
+      ],
+      "dikkat_notu": "Hız, boğumlama bozuluyorsa değil yalnız netlik korunduğunda artırılır."
+    },
+    {
+      "id": "egz-39",
+      "baslik": "Güçlü Kanca ve İki Saniye Durak",
+      "kategori": "vurgu-tonlama",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Dinleyicinin dikkatini ilk 10 saniyede toplamak",
+      "adimlar": [
+        "Bir soru veya şaşırtıcı veriyle başlayan tek cümlelik açılış yaz.",
+        "Açılışı net ve biraz yavaş oku.",
+        "Cümle bitince dudaklarını kapatıp 2 tam saniye sus.",
+        "Sonra konunun ana başlığına geçiş yap."
+      ],
+      "dikkat_notu": "İki saniye konuşmacıya uzun, dinleyiciye ise özgüvenli gelir."
+    },
+    {
+      "id": "egz-40",
+      "baslik": "Duygu Katmanı (Aynı Metin, 3 Tavır)",
+      "kategori": "vurgu-tonlama",
+      "sure_sn": 120,
+      "zorluk": "ileri",
+      "hedef": "Metnin ruhunu hız, durak ve tınıyla desteklemek",
+      "adimlar": [
+        "Kısa bir paragrafı önce nesnel bir haberci gibi oku.",
+        "Aynı paragrafı sıcak bir belgesel anlatıcısı gibi oku.",
+        "Son olarak kararlı bir konuşmacı gibi ikna edici tonla oku.",
+        "Üç kayıtta değişen öğeleri (tempo, durak, perde) not et."
+      ],
+      "dikkat_notu": "Duygu değişimi telaffuz doğruluğunu bozmamalı."
+    },
+    {
+      "id": "egz-41",
+      "baslik": "Dolgu Ses Temizliği (2 Dakika Doğaçlama)",
+      "kategori": "hitabet-sahne",
+      "sure_sn": 120,
+      "zorluk": "orta",
+      "hedef": "'eee, ııı, şey, yani' alışkanlığını sessiz durakla değiştirmek",
+      "adimlar": [
+        "Rastgele bir konu seç (ör. 'Okuduğum son kitap').",
+        "2 dakika boyunca duraksız ama sakin anlat ve kaydet.",
+        "Düşünmen gerektiğinde ses çıkarmak yerine dudaklarını kapatıp 1 saniye bekle.",
+        "Kaydı dinleyip her dolgu sese bir çentik at."
+      ],
+      "dikkat_notu": "Haftalık çentik sayısını takip ederek ilerlemeyi ölç."
+    },
+    {
+      "id": "egz-42",
+      "baslik": "What – So What – Now What Doğaçlaması",
+      "kategori": "hitabet-sahne",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Hazırlıksız sorulara düzenli ve ikna edici yanıt vermek",
+      "adimlar": [
+        "Konunu belirle ve 3 kısa başlık düşün: Nedir? Neden önemli? Şimdi ne yapmalı?",
+        "Her bölüme yaklaşık 20–25 saniye ayır.",
+        "Bölümler arasında 1 saniyelik temiz durak bırak.",
+        "Son cümleyi net bir çağrı veya özetle bitir."
+      ],
+      "dikkat_notu": "İlk cümlede konuyu doğrudan söyle; gereksiz özür veya uzun giriş yapma."
+    },
+    {
+      "id": "egz-43",
+      "baslik": "60 Saniyelik Asansör Konuşması",
+      "kategori": "hitabet-sahne",
+      "sure_sn": 60,
+      "zorluk": "kolay",
+      "hedef": "Kendini veya projeni net, enerjik ve zamanında anlatmak",
+      "adimlar": [
+        "10 saniye: Adın ve ana alanın.",
+        "25 saniye: Çözdüğün somut sorun ve bir örnek.",
+        "15 saniye: Elde edilen sonuç veya değer.",
+        "10 saniye: Doğal bir kapanış sorusu veya davet."
+      ],
+      "dikkat_notu": "Kronometre 60 saniyeyi geçiyorsa hızlanma; cümleyi kısalt."
+    },
+    {
+      "id": "egz-44",
+      "baslik": "Kamera ve Göz Teması Simülasyonu",
+      "kategori": "hitabet-sahne",
+      "sure_sn": 90,
+      "zorluk": "kolay",
+      "hedef": "Çevrimiçi toplantılarda ekrana değil lense bakarak güven kurmak",
+      "adimlar": [
+        "Kamerayı göz hizana yerleştir.",
+        "Konuşurken 3 saniyede bir kendi görüntüne değil lense odaklan.",
+        "Omuzların ve ellerin görünür, sakin ve dengeli kalsın.",
+        "90 saniyelik kaydı sessiz izleyerek beden dilini değerlendir."
+      ],
+      "dikkat_notu": "Sabit ve donuk bakış yerine doğal baş hareketleri ve hafif tebessüm kullan."
+    },
+    {
+      "id": "egz-45",
+      "baslik": "Topraklama ve Duruş Resetleme",
+      "kategori": "hitabet-sahne",
+      "sure_sn": 60,
+      "zorluk": "kolay",
+      "hedef": "Sahne heyecanında nefes ve denge merkezini geri kazanmak",
+      "adimlar": [
+        "Ayaklarını omuz genişliğinde açıp ağırlığı iki ayağa eşit dağıt.",
+        "Dizleri kilitlemeden dik ama gevşek dur.",
+        "Göğüs kafesini yükseltmeden omuzlarını geriye ve aşağıya bırak.",
+        "Bir sakin diyafram nefesi alıp ilk cümleni ver."
+      ],
+      "dikkat_notu": "Öne arkaya sallanmak dinleyicinin dikkatini konuşmadan koparır."
+    },
+    {
+      "id": "egz-46",
+      "baslik": "Zor Soruyu Yumuşakça Karşılama",
+      "kategori": "hitabet-sahne",
+      "sure_sn": 90,
+      "zorluk": "ileri",
+      "hedef": "Beklenmedik veya eleştirel sorularda sakinliğini ve ses tonunu korumak",
+      "adimlar": [
+        "Soru bittikten hemen sonra atlama; 1 saniye dur ve nefes al.",
+        "'Bu önemli bir nokta' veya 'Doğru anladıysam...' ile çerçeveyi netleştir.",
+        "Konuşma hızını normalin hafif altına düşür.",
+        "Tek ana fikir ve kısa bir kanıtla yanıtı kapat."
+      ],
+      "dikkat_notu": "Savunmacı tona geçince ses yükselir ve hız artar; nefesi hatırla."
+    },
+    {
+      "id": "egz-47",
+      "baslik": "Hikâye Anlatımı (Üç Sahne Tekniği)",
+      "kategori": "hitabet-sahne",
+      "sure_sn": 150,
+      "zorluk": "orta",
+      "hedef": "Somut sahne ve duyularla dinleyiciyi anlatıya dahil etmek",
+      "adimlar": [
+        "Sahne 1 (Bağlam): Nerede, ne zaman, kim vardı? (25 sn)",
+        "Sahne 2 (Gerilim/Dönüm Noktası): Beklenmeyen ne oldu? (45 sn)",
+        "Sahne 3 (Çözüm/Ders): Ne değişti, dinleyici ne almalı? (30 sn)",
+        "İkinci ve üçüncü sahne arasında belirgin bir durak bırak."
+      ],
+      "dikkat_notu": "Gereksiz yan ayrıntıları kes; ana mesaja hizmet eden sahnede kal."
+    },
+    {
+      "id": "egz-48",
+      "baslik": "Mikrofon ve Patlamalı Ses Testi ('P/B' Kontrolü)",
+      "kategori": "hitabet-sahne",
+      "sure_sn": 90,
+      "zorluk": "orta",
+      "hedef": "Podcast ve video kaydında patlama (plosive) seslerini azaltmak",
+      "adimlar": [
+        "Mikrofonu doğrudan ağız önüne değil, yaklaşık 30–45 derece yana konumlandır.",
+        "'Bir berber bir berbere pembe panjurlu parkta buluşalım dedi.' cümlesini kaydet.",
+        "Kulaklıkla dinleyip 'p' ve 'b' vuruşlarında rüzgâr patlaması ara.",
+        "Patlama varsa mesafeyi bir el açılığı kadar artırıp yeniden dene."
+      ],
+      "dikkat_notu": "Doğru açı ve mesafe, pahalı ekipman kadar büyük fark yaratır."
+    }
+  ]
+}

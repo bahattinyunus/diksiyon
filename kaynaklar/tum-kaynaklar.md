@@ -19,12 +19,15 @@
 - **DergiPark — Ses Eğitiminin Temel Ögeleri ve Çeşitli Söyleme Teknikleri (PDF):** https://dergipark.org.tr/tr/download/article-file/328533
 - **DergiPark — Öğrencilerin Konuşmalarında Karşılaşılan Söyleyiş ve Boğumlama:** https://dergipark.org.tr/en/pub/aded/article/827716
 
-## 3. Sözlük, Yazım ve Fonetik Başvuruları
+## 3. Sözlük, Yazım, Açık Veri ve Fonetik Başvuruları
 - **TDK Güncel Türkçe Sözlük:** https://sozluk.gov.tr/
+- **TDK GTS API (Programatik Sözlük ve Telaffuz Verisi):** https://sozluk.gov.tr/gts?ara=alkol
 - **TDK — Düzeltme İşareti:** https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/
 - **TDK — Büyük Ünlü Uyumu:** https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-unlu-uyumu/
 - **TDK — Kısaltmalar:** https://tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/
 - **TDK — Noktalama İşaretleri:** https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/
+- **Türkçe Vikikaynak (Kamu Malı Edebiyat Antolojisi):** https://tr.wikisource.org/
+- **English Wiktionary (Türkçe IPA Çevriyazı Verisi):** https://en.wiktionary.org/wiki/Category:Turkish_terms_with_IPA_pronunciation
 - **Wikipedia — Help:IPA/Turkish:** https://en.wikipedia.org/wiki/Help:IPA/Turkish
 
 ## 4. Video, Konuşma ve Podcastler

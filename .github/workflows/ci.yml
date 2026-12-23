@@ -18,11 +18,30 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Tekerleme veri setini doğrula
+      - name: Tüm veri setlerini doğrula
         run: python araclar/pratik_sayaci.py dogrula
+
+      - name: Veri seti istatistiklerini yazdır
+        run: python araclar/pratik_sayaci.py istatistik
 
       - name: Birim testlerini çalıştır
         run: python -m unittest discover -s testler -v
+
+      - name: Web stüdyosu veri paketi kontrolü
+        run: |
+          python -c "
+          import json, pathlib, sys
+          p = pathlib.Path('uygulama/veri_paketi.js')
+          if not p.exists():
+              print('uygulama/veri_paketi.js bulunamadı!', file=sys.stderr)
+              sys.exit(1)
+          text = p.read_text(encoding='utf-8')
+          payload = text.split('window.DIKSIYON_VERI = ', 1)[1].rstrip().rstrip(';')
+          data = json.loads(payload)
+          for key in ('tekerlemeler', 'telaffuz_sozlugu', 'okuma_metinleri', 'kamu_mali_antoloji', 'egzersizler', 'diksiyon_testi'):
+              assert data.get(key), f'Boş paket anahtarı: {key}'
+          print('veri_paketi.js geçerli.')
+          "
 
       - name: Markdown bağlantıları ve UTF-8 kontrolü
         run: |

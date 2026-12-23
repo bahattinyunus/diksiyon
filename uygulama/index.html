@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>diksiyon — Etkileşimli Çalışma Stüdyosu</title>
+  <title>diksiyon — 8 Sekmeli Çalışma Stüdyosu</title>
   <style>
     :root {
       --bg: #faf8f5;
@@ -12,13 +12,15 @@
       --muted: #5c6370;
       --accent: #c84b31;
       --teal: #2a6f68;
+      --gold: #9a6510;
       --border: #e5dfd5;
       --radius: 12px;
+      --shadow: 0 2px 10px rgba(22, 25, 34, 0.05);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: var(--bg);
       color: var(--ink);
       line-height: 1.6;
@@ -26,10 +28,10 @@
     header {
       background: var(--ink);
       color: #f5efe6;
-      padding: 1.5rem 1.25rem;
+      padding: 1.35rem 1.25rem;
     }
     header .wrap {
-      max-width: 960px;
+      max-width: 1120px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
@@ -39,21 +41,30 @@
     }
     header h1 {
       margin: 0;
-      font-size: 1.5rem;
+      font-size: 1.55rem;
       letter-spacing: -0.02em;
     }
     header h1 span { color: var(--accent); }
-    header p { margin: 0.25rem 0 0; color: #c7c2b8; font-size: 0.92rem; }
+    header p { margin: 0.2rem 0 0; color: #c7c2b8; font-size: 0.9rem; }
+    .header-stat {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      color: #f5efe6;
+      white-space: nowrap;
+    }
     main {
-      max-width: 960px;
-      margin: 1.5rem auto 3rem;
+      max-width: 1120px;
+      margin: 1.35rem auto 3rem;
       padding: 0 1.25rem;
     }
     .tabs {
       display: flex;
-      gap: 0.5rem;
+      gap: 0.45rem;
       flex-wrap: wrap;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.2rem;
       border-bottom: 1px solid var(--border);
       padding-bottom: 0.75rem;
     }
@@ -61,13 +72,14 @@
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--ink);
-      padding: 0.55rem 1rem;
+      padding: 0.5rem 0.9rem;
       border-radius: 999px;
       cursor: pointer;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.87rem;
       transition: all 0.15s ease;
     }
+    .tab-btn:hover { border-color: var(--ink); }
     .tab-btn.active {
       background: var(--ink);
       color: #fff;
@@ -81,56 +93,100 @@
       border-radius: var(--radius);
       padding: 1.25rem;
       margin-bottom: 1rem;
+      box-shadow: var(--shadow);
     }
+    .card h2, .card h3 { margin-top: 0; }
     .row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.85rem;
+      gap: 0.8rem;
       align-items: flex-end;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 0.9rem;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
     }
     label {
       display: flex;
       flex-direction: column;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--muted);
       gap: 0.25rem;
       font-weight: 600;
     }
-    input[type="number"], input[type="text"], select, textarea {
+    input[type="number"], input[type="text"], input[type="search"], select, textarea {
       padding: 0.5rem 0.65rem;
       border: 1px solid var(--border);
       border-radius: 8px;
       font: inherit;
       color: var(--ink);
       background: #fff;
+      font-weight: 400;
     }
-    textarea { width: 100%; min-height: 150px; resize: vertical; }
+    textarea { width: 100%; min-height: 145px; resize: vertical; line-height: 1.65; }
     .btn {
       background: var(--accent);
       color: #fff;
       border: none;
-      padding: 0.6rem 1.15rem;
+      padding: 0.56rem 1.05rem;
       border-radius: 8px;
       font-weight: 600;
       cursor: pointer;
-      font-size: 0.92rem;
+      font-size: 0.88rem;
+      transition: opacity 0.15s;
     }
+    .btn:hover { opacity: 0.92; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
     .btn.secondary {
       background: var(--surface);
       color: var(--ink);
       border: 1px solid var(--border);
     }
     .btn.teal { background: var(--teal); }
+    .btn.sm { padding: 0.36rem 0.72rem; font-size: 0.82rem; }
+    .chip {
+      background: #f3eee5;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 0.28rem 0.68rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .chip.active { background: var(--teal); color: #fff; border-color: var(--teal); }
+    .badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.14rem 0.52rem;
+      border-radius: 999px;
+      background: #f1ebe1;
+      color: var(--ink);
+      margin-right: 0.3rem;
+      margin-bottom: 0.2rem;
+    }
+    .badge.kolay, .badge.ok { background: #e1f3ec; color: #1d5c4e; }
+    .badge.orta, .badge.warn { background: #fdf0db; color: #8c5308; }
+    .badge.ileri, .badge.err { background: #fbe4df; color: #9c2b17; }
+    .badge.ipa { background: #e8eef7; color: #244778; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .muted { color: var(--muted); font-size: 0.88rem; }
     .breath-stage {
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 2rem 1rem;
+      padding: 1.8rem 1rem 1.2rem;
       gap: 1rem;
     }
     .circle {
-      width: 170px;
-      height: 170px;
+      width: 180px;
+      height: 180px;
       border-radius: 50%;
       background: radial-gradient(circle at 35% 35%, #3b8d84, var(--teal));
       color: #fff;
@@ -140,61 +196,100 @@
       justify-content: center;
       font-weight: 700;
       transition: transform 0.9s ease-in-out, background 0.4s ease;
-      box-shadow: 0 12px 30px rgba(42, 111, 104, 0.2);
+      box-shadow: 0 12px 30px rgba(42, 111, 104, 0.22);
     }
-    .circle.inhale { transform: scale(1.22); }
-    .circle.hold { transform: scale(1.22); background: radial-gradient(circle at 35% 35%, #d6654c, var(--accent)); }
-    .circle.exhale { transform: scale(0.88); }
-    .circle .sec { font-size: 2.1rem; line-height: 1.1; }
-    .circle .phase { font-size: 0.9rem; opacity: 0.95; }
-    .tek-item {
+    .circle.inhale { transform: scale(1.2); }
+    .circle.hold { transform: scale(1.2); background: radial-gradient(circle at 35% 35%, #d6654c, var(--accent)); }
+    .circle.exhale { transform: scale(0.86); }
+    .circle .sec { font-size: 2.3rem; line-height: 1.1; }
+    .circle .phase { font-size: 0.92rem; opacity: 0.95; }
+    .tek-item, .dict-item, .ex-item {
       border-left: 4px solid var(--accent);
-      padding-left: 1rem;
-      margin: 1rem 0;
+      background: #fcfaf7;
+      border-radius: 0 10px 10px 0;
+      padding: 0.9rem 1rem;
+      margin: 0.75rem 0;
     }
-    .badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 0.15rem 0.55rem;
-      border-radius: 999px;
-      background: #f1ebe1;
-      color: var(--ink);
-      margin-right: 0.35rem;
-    }
-    .badge.kolay { background: #e1f3ec; color: #1d5c4e; }
-    .badge.orta { background: #fdf0db; color: #8c5308; }
-    .badge.ileri { background: #fbe4df; color: #9c2b17; }
-    .tek-text { font-size: 1.15rem; font-weight: 600; margin: 0.5rem 0; }
-    .muted { color: var(--muted); font-size: 0.9rem; }
+    .dict-item { border-left-color: var(--teal); }
+    .ex-item { border-left-color: var(--gold); }
+    .tek-text { font-size: 1.08rem; font-weight: 600; margin: 0.4rem 0; }
+    .pass-checks { display: flex; gap: 0.85rem; flex-wrap: wrap; margin-top: 0.5rem; font-size: 0.83rem; color: var(--muted); }
+    .pass-checks label { flex-direction: row; align-items: center; gap: 0.3rem; font-weight: 500; cursor: pointer; }
     .prompter {
       background: var(--ink);
       color: #f5efe6;
       border-radius: var(--radius);
       padding: 1.5rem;
-      height: 220px;
+      height: 250px;
       overflow-y: auto;
       font-size: 1.35rem;
-      line-height: 1.8;
-      margin-top: 1rem;
+      line-height: 1.85;
+      margin-top: 0.9rem;
+      white-space: pre-wrap;
     }
+    .prompter.mirror { transform: scaleX(-1); }
+    .prompter strong { color: #ffcf96; }
+    .metronome-dots { display: flex; gap: 0.45rem; align-items: center; }
+    .dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #e2dcd1;
+      transition: transform 0.08s, background 0.08s;
+    }
+    .dot.active { background: var(--accent); transform: scale(1.25); }
+    .dot.beat1.active { background: var(--teal); transform: scale(1.35); }
+    .stat-tile {
+      background: #fcfaf7;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+    }
+    .stat-num { font-size: 1.75rem; font-weight: 800; color: var(--ink); line-height: 1.15; }
+    .stat-label { font-size: 0.82rem; color: var(--muted); margin-top: 0.2rem; }
+    .analysis-box {
+      background: #fcfaf7;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      margin-top: 0.9rem;
+    }
+    .quiz-opt {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem 0.9rem;
+      margin: 0.45rem 0;
+      cursor: pointer;
+      font: inherit;
+      color: var(--ink);
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--ink); background: #faf7f2; }
+    .quiz-opt.correct { background: #e1f3ec; border-color: #1d5c4e; color: #123e34; font-weight: 600; }
+    .quiz-opt.wrong { background: #fbe4df; border-color: #9c2b17; color: #6e1c0e; }
     .rubric-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 0.9rem;
     }
-    .score-box {
-      font-size: 1.8rem;
-      font-weight: 800;
-      color: var(--teal);
-    }
-    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
-    th, td { text-align: left; padding: 0.5rem; border-bottom: 1px solid var(--border); }
+    .score-box { font-size: 1.9rem; font-weight: 800; color: var(--teal); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    th, td { text-align: left; padding: 0.52rem 0.5rem; border-bottom: 1px solid var(--border); }
+    .bar-row { display: flex; align-items: center; gap: 0.6rem; margin: 0.35rem 0; font-size: 0.83rem; }
+    .bar-track { flex: 1; height: 10px; background: #ede8df; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: var(--teal); border-radius: 999px; }
     footer {
       text-align: center;
       color: var(--muted);
-      font-size: 0.84rem;
-      padding: 1.5rem;
+      font-size: 0.83rem;
+      padding: 1.5rem 1rem 2.2rem;
+    }
+    @media (max-width: 640px) {
+      header h1 { font-size: 1.3rem; }
+      .tab-btn { font-size: 0.8rem; padding: 0.42rem 0.72rem; }
     }
   </style>
 </head>
@@ -203,22 +298,36 @@
     <div class="wrap">
       <div>
         <h1><span>diksiyon</span> · Çalışma Stüdyosu</h1>
-        <p>Diyafram nefesi, tekerleme kartları, teleprompter ve öz değerlendirme — sıfır bağımlılık, çevrimdışı çalışır.</p>
+        <p>Nefes, tekerleme, TDK doğrulamalı sözlük, teleprompter, analiz, egzersiz, sınav ve rubrik — %100 çevrimdışı.</p>
       </div>
+      <div id="header-stat" class="header-stat">Veri yükleniyor…</div>
     </div>
   </header>
 
   <main>
     <nav class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="nefes">Diyafram Nefesi</button>
-      <button class="tab-btn" data-tab="tekerleme">Tekerleme Kartları</button>
-      <button class="tab-btn" data-tab="okuma">Okuma &amp; Teleprompter</button>
-      <button class="tab-btn" data-tab="rubrik">Öz Değerlendirme</button>
+      <button class="tab-btn active" data-tab="nefes">1. Nefes</button>
+      <button class="tab-btn" data-tab="tekerleme">2. Tekerleme &amp; Metronom</button>
+      <button class="tab-btn" data-tab="sozluk">3. Telaffuz Sözlüğü</button>
+      <button class="tab-btn" data-tab="okuma">4. Okuma &amp; Analiz</button>
+      <button class="tab-btn" data-tab="egzersiz">5. Egzersizler</button>
+      <button class="tab-btn" data-tab="sinav">6. Diksiyon Sınavı</button>
+      <button class="tab-btn" data-tab="rubrik">7. Öz Değerlendirme</button>
+      <button class="tab-btn" data-tab="veri">8. Veri Özeti</button>
     </nav>
 
     <!-- 1. NEFES -->
     <section id="tab-nefes" class="panel active">
       <div class="card">
+        <div class="row" style="margin-bottom:0.85rem;">
+          <button class="chip preset-btn" data-al="4" data-tut="4" data-ver="8">4-4-8 Dengeli</button>
+          <button class="chip preset-btn" data-al="4" data-tut="2" data-ver="8">4-2-8 Günlük</button>
+          <button class="chip preset-btn" data-al="4" data-tut="7" data-ver="8">4-7-8 Sakinleştirici</button>
+          <button class="chip preset-btn" data-al="5" data-tut="0" data-ver="10">5-0-10 Sürekli</button>
+          <label style="flex-direction:row; align-items:center; gap:0.35rem; margin-left:auto;">
+            <input id="n-ses" type="checkbox" checked /> Sesli geçiş uyarısı
+          </label>
+        </div>
         <div class="row">
           <label>Al (sn)<input id="n-al" type="number" min="2" max="12" value="4" /></label>
           <label>Tut (sn)<input id="n-tut" type="number" min="0" max="12" value="4" /></label>
@@ -237,12 +346,40 @@
       </div>
     </section>
 
-    <!-- 2. TEKERLEME -->
+    <!-- 2. TEKERLEME & METRONOM & KAYIT -->
     <section id="tab-tekerleme" class="panel">
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-bottom:0.65rem;">Ritim Metronomu (Web Audio)</h3>
+          <div class="row">
+            <label>BPM (60–200)<input id="m-bpm" type="number" min="60" max="200" value="130" /></label>
+            <button id="m-toggle" class="btn teal">Başlat</button>
+            <div class="metronome-dots" id="m-dots">
+              <span class="dot beat1"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+          </div>
+          <p class="muted" style="margin:0.6rem 0 0;">Dengeli konuşma bandı: <strong>120–140</strong> vuruş/dk.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:0.65rem;">Tarayıcı İçi Ses Kayıt &amp; Dinleme</h3>
+          <div class="row">
+            <button id="rec-start" class="btn">Kaydı Başlat</button>
+            <button id="rec-stop" class="btn secondary" disabled>Durdur</button>
+            <span id="rec-status" class="muted">Hazır (yalnız bu cihazda saklanır).</span>
+          </div>
+          <audio id="rec-audio" controls style="width:100%; margin-top:0.75rem; display:none;"></audio>
+        </div>
+      </div>
+
       <div class="card">
         <div class="row">
-          <label>Ses Grubu
-            <select id="t-grup"><option value="">Tümü</option></select>
+          <label>Ses Grubu<select id="t-grup"><option value="">Tümü</option></select></label>
+          <label>Tür
+            <select id="t-tur">
+              <option value="">Tümü</option>
+              <option value="geleneksel">Geleneksel</option>
+              <option value="calisma-cumlesi">Çalışma Cümlesi</option>
+            </select>
           </label>
           <label>Zorluk
             <select id="t-zorluk">
@@ -252,37 +389,101 @@
               <option value="ileri">İleri</option>
             </select>
           </label>
-          <label>Adet<input id="t-adet" type="number" min="1" max="10" value="3" /></label>
-          <button id="t-sec" class="btn">Rastgele Seç</button>
+          <label style="flex:1; min-width:160px;">Ara<input id="t-ara" type="search" placeholder="örn. rüzgâr, şişe, alkol" /></label>
+          <label>Adet<input id="t-adet" type="number" min="1" max="20" value="4" /></label>
+          <button id="t-sec" class="btn">Seç</button>
         </div>
-        <p class="muted" style="margin-top:0.75rem;">
-          <strong>3 geçiş kuralı:</strong> 1) Yavaş ve abartılı &rarr; 2) Orta ve doğal &rarr; 3) Kaydet ve düşen sesi işaretle.
-        </p>
+        <div id="t-meta" class="muted" style="margin-top:0.65rem;"></div>
         <div id="t-liste"></div>
       </div>
     </section>
 
-    <!-- 3. OKUMA & TELEPROMPTER -->
-    <section id="tab-okuma" class="panel">
+    <!-- 3. TELAFFUZ SÖZLÜĞÜ -->
+    <section id="tab-sozluk" class="panel">
       <div class="card">
-        <label>Okuma Metni
-          <textarea id="o-metin">İyi bir konuşmacı, yalnızca kelimeleri doğru seslendiren kişi değildir. Dinleyicisine düşünme payı bırakan, nefesini anlamın bittiği yerde tazeleyen ve gereksiz aceleden kaçınan kişidir. Günlük yaşamda çoğu zaman ne söylediğimize odaklanır, nasıl söylediğimizi unuturuz. Oysa aynı cümle; farklı bir durak, dengeli bir hız ve yerli yerinde bir vurguyla bambaşka bir etki bırakır.
-
-Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürümek daha doğruydu. Akşam olunca bütün ev ışıklarını yaktık, pencereyi aralayıp serin havayı içimize çektik.</textarea>
-        </label>
-        <div class="row" style="margin-top:0.85rem;">
-          <label>Hedef Hız (kelime/dk)
-            <input id="o-hiz" type="number" min="80" max="200" value="130" />
+        <div class="row" style="margin-bottom:0.75rem;">
+          <label style="flex:1; min-width:220px;">Sözcük, hata veya kural ara
+            <input id="s-ara" type="search" placeholder="örn. alkol, hikâye, eşofman, TDK, Ankara" />
           </label>
-          <div id="o-istatistik" class="muted" style="padding-bottom:0.45rem;"></div>
-          <button id="o-baslat" class="btn teal">Teleprompter Başlat</button>
-          <button id="o-durdur" class="btn secondary">Durdur / Sıfırla</button>
+          <label>Gösterim Adedi<input id="s-adet" type="number" min="5" max="250" value="20" /></label>
         </div>
-        <div id="o-prompter" class="prompter"></div>
+        <div id="s-chips" class="row" style="gap:0.4rem; margin-bottom:0.75rem;"></div>
+        <div id="s-meta" class="muted"></div>
+        <div id="s-liste"></div>
       </div>
     </section>
 
-    <!-- 4. RUBRİK -->
+    <!-- 4. OKUMA, TELEPROMPTER & ANLIK ANALİZ -->
+    <section id="tab-okuma" class="panel">
+      <div class="card">
+        <div class="row" style="margin-bottom:0.75rem;">
+          <label>Kaynak Havuzu
+            <select id="o-havuz">
+              <option value="okuma">Okuma Metinleri (İşaretli / Düz)</option>
+              <option value="antoloji">Kamu Malı Antoloji (Vikikaynak)</option>
+            </select>
+          </label>
+          <label style="flex:1; min-width:240px;">Metin Seç
+            <select id="o-sec"></select>
+          </label>
+          <label style="flex-direction:row; align-items:center; gap:0.35rem;">
+            <input id="o-isaretli" type="checkbox" checked /> Durak/vurgu işaretli
+          </label>
+        </div>
+        <label>Metin Alanı (kendi metnini de yapıştırabilirsin)
+          <textarea id="o-metin"></textarea>
+        </label>
+        <div class="row" style="margin-top:0.8rem;">
+          <label>Hedef Hız (k/dk)<input id="o-hiz" type="number" min="80" max="200" value="130" /></label>
+          <label>Yazı Boyutu (px)<input id="o-boyut" type="number" min="16" max="42" value="22" /></label>
+          <label style="flex-direction:row; align-items:center; gap:0.35rem;">
+            <input id="o-ayna" type="checkbox" /> Ayna modu
+          </label>
+          <button id="o-baslat" class="btn teal">Teleprompter Başlat</button>
+          <button id="o-durdur" class="btn secondary">Durdur / Başa Dön</button>
+        </div>
+        <div id="o-istatistik" class="muted" style="margin-top:0.6rem;"></div>
+        <div id="o-prompter" class="prompter"></div>
+        <div id="o-analiz" class="analysis-box"></div>
+      </div>
+    </section>
+
+    <!-- 5. EGZERSİZLER -->
+    <section id="tab-egzersiz" class="panel">
+      <div class="card">
+        <div class="row" style="margin-bottom:0.75rem;">
+          <label>Kategori<select id="e-kat"><option value="">Tümü</option></select></label>
+          <label>Zorluk
+            <select id="e-zor">
+              <option value="">Tümü</option>
+              <option value="kolay">Kolay</option>
+              <option value="orta">Orta</option>
+              <option value="ileri">İleri</option>
+            </select>
+          </label>
+          <div id="e-sayac-kutu" style="margin-left:auto; display:flex; align-items:center; gap:0.6rem;">
+            <strong id="e-timer-label">Hazır</strong>
+            <button id="e-timer-stop" class="btn secondary sm">Sayacı Durdur</button>
+          </div>
+        </div>
+        <div id="e-liste"></div>
+      </div>
+    </section>
+
+    <!-- 6. DİKSİYON SINAVI -->
+    <section id="tab-sinav" class="panel">
+      <div class="card">
+        <div class="row" style="margin-bottom:0.85rem;">
+          <label>Kategori<select id="q-kat"><option value="">Tümü (Karma)</option></select></label>
+          <label>Soru Sayısı<input id="q-adet" type="number" min="3" max="40" value="10" /></label>
+          <button id="q-baslat" class="btn teal">Yeni Sınav Başlat</button>
+          <div id="q-skor" style="margin-left:auto; font-weight:700; color:var(--teal);"></div>
+        </div>
+        <div id="q-alan" class="muted">Kategori ve soru sayısını seçip "Yeni Sınav Başlat" düğmesine tıkla.</div>
+      </div>
+    </section>
+
+    <!-- 7. ÖZ DEĞERLENDİRME -->
     <section id="tab-rubrik" class="panel">
       <div class="card">
         <div class="rubric-grid" id="r-sliders"></div>
@@ -292,26 +493,86 @@ Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürüme
             <div class="score-box"><span id="r-toplam">18</span> / 30</div>
           </div>
           <label style="flex:1; min-width:220px;">Bir sonraki güne tek düzeltme notu
-            <input id="r-not" type="text" placeholder="Örn. cümle sonundaki -yor eklerini yutmamak" />
+            <input id="r-not" type="text" placeholder="Örn. kontrolü ve protokolü ince l" />
           </label>
           <button id="r-kaydet" class="btn">Kaydı Ekle</button>
+          <button id="r-csv" class="btn secondary">CSV İndir</button>
         </div>
       </div>
       <div class="card">
-        <h3 style="margin-top:0;">Gelişim Geçmişi (Tarayıcı Belleği)</h3>
+        <h3>Gelişim Grafiği ve Geçmiş (Tarayıcı Belleği)</h3>
+        <div id="r-grafik" style="margin-bottom:0.9rem;"></div>
         <table>
           <thead><tr><th>Tarih</th><th>Puan</th><th>Tek Düzeltme Notu</th></tr></thead>
           <tbody id="r-gecmis"></tbody>
         </table>
       </div>
     </section>
+
+    <!-- 8. VERİ ÖZETİ -->
+    <section id="tab-veri" class="panel">
+      <div class="card">
+        <h2 style="margin-bottom:0.5rem;">Depo Veri Seti ve Kaynak Özeti</h2>
+        <p class="muted" style="margin-top:0;">Tüm veri setleri <code>uygulama/veri_paketi.js</code> üzerinden yerel olarak yüklenir; internet bağlantısı gerektirmez.</p>
+        <div id="v-tiles" class="grid-3" style="margin-bottom:1rem;"></div>
+        <div id="v-detay" class="grid-2"></div>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <code>diksiyon</code> açık kaynak çalışma deposu · MIT / CC BY-SA 4.0
+    <code>diksiyon</code> açık kaynak çalışma deposu · MIT / CC BY-SA 4.0 · Canlı kaynaklar: TDK GTS, Wiktionary, Türkçe Vikikaynak
   </footer>
 
+  <script src="veri_paketi.js"></script>
   <script>
+    const D = window.DIKSIYON_VERI || {
+      tekerlemeler: [],
+      telaffuz_sozlugu: [],
+      okuma_metinleri: [],
+      kamu_mali_antoloji: [],
+      egzersizler: [],
+      diksiyon_testi: [],
+      istatistik: {}
+    };
+
+    const UNLULER = new Set("aeıioöuüâîûAEIİOÖUÜÂÎÛ".split(""));
+    const UNSUZLER = new Set("bcçdfgğhjklmnprsştvyzBCÇDFGĞHJKLMNPRSŞTVYZ".split(""));
+
+    function esc(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+    function trLower(s) {
+      return String(s ?? "").replace(/I/g, "ı").replace(/İ/g, "i").toLocaleLowerCase("tr-TR");
+    }
+    function beep(freq = 520, ms = 90, gainVal = 0.06) {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = beep._ctx || (beep._ctx = new AudioCtx());
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.value = freq;
+        gain.gain.value = gainVal;
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        setTimeout(() => { osc.stop(); }, ms);
+      } catch (_) {}
+    }
+
+    // Üst istatistik rozeti
+    const toplamKayit = D.tekerlemeler.length + D.telaffuz_sozlugu.length +
+      D.okuma_metinleri.length + D.kamu_mali_antoloji.length +
+      D.egzersizler.length + D.diksiyon_testi.length;
+    document.getElementById("header-stat").textContent = `${toplamKayit} kayıt · 6 veri seti`;
+
     // Sekme geçişleri
     document.querySelectorAll(".tab-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -322,12 +583,20 @@ Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürüme
       });
     });
 
-    // 1. Diyafram Nefesi
+    // 1. DİYAFRAM NEFESİ
     let nefesTimer = null;
     const circle = document.getElementById("breath-circle");
     const secEl = document.getElementById("breath-sec");
     const phaseEl = document.getElementById("breath-phase");
     const infoEl = document.getElementById("breath-info");
+
+    document.querySelectorAll(".preset-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        document.getElementById("n-al").value = b.dataset.al;
+        document.getElementById("n-tut").value = b.dataset.tut;
+        document.getElementById("n-ver").value = b.dataset.ver;
+      });
+    });
 
     function nefesDurdur(mesaj = "Durduruldu.") {
       if (nefesTimer) clearInterval(nefesTimer);
@@ -336,7 +605,6 @@ Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürüme
       phaseEl.textContent = "Hazır";
       infoEl.textContent = mesaj;
     }
-
     document.getElementById("n-durdur").addEventListener("click", () => nefesDurdur());
     document.getElementById("n-baslat").addEventListener("click", () => {
       nefesDurdur();
@@ -344,24 +612,24 @@ Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürüme
       const tut = Math.max(0, Number(document.getElementById("n-tut").value) || 0);
       const ver = Math.max(4, Number(document.getElementById("n-ver").value) || 8);
       const tur = Math.max(1, Number(document.getElementById("n-tur").value) || 5);
+      const sesAcik = document.getElementById("n-ses").checked;
 
       const adimlar = [];
       for (let t = 1; t <= tur; t++) {
-        adimlar.push({ faz: "Nefes al", sinif: "inhale", sure: al, tur: t });
-        if (tut > 0) adimlar.push({ faz: "Tut", sinif: "hold", sure: tut, tur: t });
-        adimlar.push({ faz: "Ver (sss)", sinif: "exhale", sure: ver, tur: t });
+        adimlar.push({ faz: "Nefes al", sinif: "inhale", sure: al, tur: t, freq: 520 });
+        if (tut > 0) adimlar.push({ faz: "Tut", sinif: "hold", sure: tut, tur: t, freq: 440 });
+        adimlar.push({ faz: "Ver (sss)", sinif: "exhale", sure: ver, tur: t, freq: 360 });
       }
-
-      let idx = 0;
-      let kalan = adimlar[0].sure;
-      function guncelle() {
+      let idx = 0, kalan = adimlar[0].sure;
+      function guncelle(yeniFaz = false) {
         const a = adimlar[idx];
         circle.className = "circle " + a.sinif;
         phaseEl.textContent = a.faz;
         secEl.textContent = kalan;
         infoEl.textContent = `Tur ${a.tur} / ${tur}`;
+        if (yeniFaz && sesAcik) beep(a.freq, 110, 0.05);
       }
-      guncelle();
+      guncelle(true);
       nefesTimer = setInterval(() => {
         kalan -= 1;
         if (kalan <= 0) {
@@ -369,108 +637,289 @@ Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürüme
           if (idx >= adimlar.length) {
             nefesDurdur(`Tebrikler! ${tur} tur diyafram nefesi tamamlandı.`);
             secEl.textContent = "✓";
+            if (sesAcik) beep(660, 180, 0.06);
             return;
           }
           kalan = adimlar[idx].sure;
+          guncelle(true);
+        } else {
+          guncelle(false);
         }
-        guncelle();
       }, 1000);
     });
 
-    // 2. Tekerleme Kartları
-    const YEDEK_TEKERLEMELER = [
-      { id: "bpm-01", grup: "b-p-m", tur: "geleneksel", zorluk: "kolay", metin: "Bir berber bir berbere, gel beraber bir berber dükkânı açalım demiş.", odak: "Dudak patlamalılarının (b/p) net ayrımı", yaygin_hata: "Hızlanırken 'r' sesinin düşmesi" },
-      { id: "ss-01", grup: "s-s", tur: "geleneksel", zorluk: "kolay", metin: "Şu köşe yaz köşesi, şu köşe kış köşesi, ortada su şişesi.", odak: "Diş ıslığı (s) ile damak sürtünmelisi (ş) ayrımı", yaygin_hata: "'Su şişesi' geçişinde 's' sesinin 'ş'ye kayması" },
-      { id: "yg-01", grup: "yumusak-g", tur: "calisma-cumlesi", zorluk: "kolay", metin: "Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürümek daha doğruydu.", odak: "'ğ' sesini sertleştirmeden söyleme", yaygin_hata: "'Değil' kelimesini sert gırtlak sesiyle veya 'diil' biçiminde okumak" },
-      { id: "l-02", grup: "l", tur: "calisma-cumlesi", zorluk: "ileri", metin: "Protokolü kabul edilen kontrol planı, alkolü dışarıda bırakan rol dağılımıyla tamamlandı.", odak: "TDK standart ince 'l' alan alıntı sözcükler", yaygin_hata: "'Kontrolü', 'alkolü' ve 'rol' sözcüklerini kalın 'l' ile okumak" }
-    ];
-    let tekerlemeler = [...YEDEK_TEKERLEMELER];
-
-    function grupSecenekleriniDoldur() {
-      const sel = document.getElementById("t-grup");
-      sel.innerHTML = '<option value="">Tümü</option>';
-      const gruplar = [...new Set(tekerlemeler.map((t) => t.grup))].sort();
-      gruplar.forEach((g) => {
-        const opt = document.createElement("option");
-        opt.value = g;
-        opt.textContent = g;
-        sel.appendChild(opt);
-      });
-    }
-
-    function tekerlemeGoster() {
-      const grup = document.getElementById("t-grup").value;
-      const zorluk = document.getElementById("t-zorluk").value;
-      const adet = Math.max(1, Number(document.getElementById("t-adet").value) || 3);
-      let havuz = tekerlemeler.filter((k) => (!grup || k.grup === grup) && (!zorluk || k.zorluk === zorluk));
-      const liste = document.getElementById("t-liste");
-      if (!havuz.length) {
-        liste.innerHTML = '<p class="muted">Bu filtreyle eşleşen kayıt bulunamadı.</p>';
+    // 2. TEKERLEME, METRONOM VE KAYIT
+    let metTimer = null, metBeat = 0;
+    const dots = document.querySelectorAll("#m-dots .dot");
+    document.getElementById("m-toggle").addEventListener("click", (e) => {
+      if (metTimer) {
+        clearInterval(metTimer);
+        metTimer = null;
+        dots.forEach((d) => d.classList.remove("active"));
+        e.target.textContent = "Başlat";
         return;
       }
-      havuz = havuz.sort(() => Math.random() - 0.5).slice(0, adet);
-      liste.innerHTML = havuz.map((k) => `
-        <div class="tek-item">
-          <div>
-            <span class="badge">${k.grup}</span>
-            <span class="badge ${k.zorluk}">${k.zorluk}</span>
-            <span class="badge">${k.tur}</span>
+      const bpm = Math.min(200, Math.max(60, Number(document.getElementById("m-bpm").value) || 130));
+      const ms = 60000 / bpm;
+      metBeat = 0;
+      const tick = () => {
+        const b = metBeat % 4;
+        dots.forEach((d, i) => d.classList.toggle("active", i === b));
+        beep(b === 0 ? 740 : 480, 45, b === 0 ? 0.07 : 0.04);
+        metBeat += 1;
+      };
+      tick();
+      metTimer = setInterval(tick, ms);
+      e.target.textContent = "Durdur";
+    });
+
+    let mediaRecorder = null, audioChunks = [];
+    const recStart = document.getElementById("rec-start");
+    const recStop = document.getElementById("rec-stop");
+    const recStatus = document.getElementById("rec-status");
+    const recAudio = document.getElementById("rec-audio");
+    recStart.addEventListener("click", async () => {
+      if (!navigator.mediaDevices || !window.MediaRecorder) {
+        recStatus.textContent = "Bu tarayıcıda ses kaydı desteklenmiyor.";
+        return;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        audioChunks = [];
+        mediaRecorder = new MediaRecorder(stream);
+        mediaRecorder.ondataavailable = (ev) => audioChunks.push(ev.data);
+        mediaRecorder.onstop = () => {
+          const blob = new Blob(audioChunks, { type: "audio/webm" });
+          recAudio.src = URL.createObjectURL(blob);
+          recAudio.style.display = "block";
+          stream.getTracks().forEach((t) => t.stop());
+          recStatus.textContent = "Kayıt hazır — dinleyip kontrol et.";
+        };
+        mediaRecorder.start();
+        recStart.disabled = true;
+        recStop.disabled = false;
+        recStatus.textContent = "Kaydediliyor…";
+      } catch (_) {
+        recStatus.textContent = "Mikrofon izni verilmedi veya cihaz bulunamadı.";
+      }
+    });
+    recStop.addEventListener("click", () => {
+      if (mediaRecorder && mediaRecorder.state !== "inactive") mediaRecorder.stop();
+      recStart.disabled = false;
+      recStop.disabled = true;
+    });
+
+    const tGrupSel = document.getElementById("t-grup");
+    [...new Set(D.tekerlemeler.map((t) => t.grup))].sort().forEach((g) => {
+      const o = document.createElement("option");
+      o.value = g; o.textContent = g;
+      tGrupSel.appendChild(o);
+    });
+    function tekerlemeGoster() {
+      const grup = tGrupSel.value;
+      const tur = document.getElementById("t-tur").value;
+      const zorluk = document.getElementById("t-zorluk").value;
+      const ara = trLower(document.getElementById("t-ara").value.trim());
+      const adet = Math.max(1, Number(document.getElementById("t-adet").value) || 4);
+      let havuz = D.tekerlemeler.filter((k) =>
+        (!grup || k.grup === grup) &&
+        (!tur || k.tur === tur) &&
+        (!zorluk || k.zorluk === zorluk) &&
+        (!ara || trLower(k.metin + " " + k.odak + " " + k.yaygin_hata).includes(ara))
+      );
+      document.getElementById("t-meta").textContent = `${havuz.length} eşleşme bulundu.`;
+      const secili = havuz.slice().sort(() => Math.random() - 0.5).slice(0, adet);
+      document.getElementById("t-liste").innerHTML = secili.length
+        ? secili.map((k) => `
+          <div class="tek-item">
+            <div>
+              <span class="badge">${esc(k.grup)}</span>
+              <span class="badge ${esc(k.zorluk)}">${esc(k.zorluk)}</span>
+              <span class="badge">${esc(k.tur)}</span>
+              <span class="muted">${esc(k.id)}</span>
+            </div>
+            <div class="tek-text">${esc(k.metin)}</div>
+            <div class="muted"><strong>Odak:</strong> ${esc(k.odak)}</div>
+            <div class="muted"><strong>Yaygın hata:</strong> ${esc(k.yaygin_hata)}</div>
+            <div class="pass-checks">
+              <label><input type="checkbox" /> 1. Yavaş &amp; abartılı</label>
+              <label><input type="checkbox" /> 2. Doğal hız</label>
+              <label><input type="checkbox" /> 3. Kayıt &amp; kontrol</label>
+            </div>
           </div>
-          <div class="tek-text">${k.metin}</div>
-          <div class="muted"><strong>Odak:</strong> ${k.odak}</div>
-          <div class="muted"><strong>Yaygın hata:</strong> ${k.yaygin_hata}</div>
+        `).join("")
+        : '<p class="muted">Bu filtreyle eşleşen kayıt bulunamadı.</p>';
+    }
+    ["t-sec", "t-grup", "t-tur", "t-zorluk"].forEach((id) => {
+      document.getElementById(id).addEventListener(id === "t-sec" ? "click" : "change", tekerlemeGoster);
+    });
+    document.getElementById("t-ara").addEventListener("input", tekerlemeGoster);
+    tekerlemeGoster();
+
+    // 3. TELAFFUZ SÖZLÜĞÜ
+    let seciliSozlukKat = "";
+    const sKatAdlari = {
+      "": "Tümü",
+      "ince-l": "İnce l",
+      "uzun-unlu-ve-sapka": "Uzun Ünlü & ^",
+      "yanlis-soyleyis": "Yaygın Hatalar",
+      "daralma-ve-ek": "Daralma & Ek",
+      "kisaltmalar": "Kısaltmalar",
+      "yer-adi-vurgusu": "Yer Adı Vurgusu"
+    };
+    const sChipsEl = document.getElementById("s-chips");
+    Object.entries(sKatAdlari).forEach(([val, lbl]) => {
+      const b = document.createElement("button");
+      b.className = "chip" + (val === "" ? " active" : "");
+      b.textContent = lbl;
+      b.addEventListener("click", () => {
+        seciliSozlukKat = val;
+        sChipsEl.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+        b.classList.add("active");
+        sozlukGoster();
+      });
+      sChipsEl.appendChild(b);
+    });
+    function sozlukGoster() {
+      const ara = trLower(document.getElementById("s-ara").value.trim());
+      const adet = Math.max(5, Number(document.getElementById("s-adet").value) || 20);
+      const liste = D.telaffuz_sozlugu.filter((k) =>
+        (!seciliSozlukKat || k.kategori === seciliSozlukKat) &&
+        (!ara || trLower(k.sozcuk + " " + k.dogru_soyleyis + " " + k.yaygin_hata + " " + k.kural + " " + (k.tdk_anlam || "")).includes(ara))
+      );
+      document.getElementById("s-meta").textContent = `${liste.length} kayıttan ${Math.min(adet, liste.length)} tanesi gösteriliyor.`;
+      document.getElementById("s-liste").innerHTML = liste.slice(0, adet).map((k) => `
+        <div class="dict-item">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem;">
+            <strong style="font-size:1.1rem;">${esc(k.sozcuk)}</strong>
+            ${k.ipa ? `<span class="badge ipa">${esc(k.ipa)}</span>` : ""}
+            <span class="badge">${esc(k.kategori)}</span>
+            ${k.tdk_lisan ? `<span class="badge">${esc(k.tdk_lisan)}</span>` : ""}
+            ${k.tdk_taki ? `<span class="badge ok">TDK ek: -${esc(k.tdk_taki)}</span>` : ""}
+          </div>
+          <div style="margin-top:0.35rem;">
+            <span class="badge ok">Doğru</span> <strong>${esc(k.dogru_soyleyis)}</strong> &nbsp;
+            <span class="badge err">Hata</span> ${esc(k.yaygin_hata)}
+          </div>
+          <div class="muted" style="margin-top:0.25rem;">${esc(k.kural)}</div>
+          ${k.tdk_telaffuz ? `<div class="muted"><strong>TDK telaffuz:</strong> ${esc(k.tdk_telaffuz)}</div>` : ""}
+          ${k.tdk_anlam ? `<div class="muted"><strong>TDK anlam:</strong> ${esc(k.tdk_anlam)}</div>` : ""}
+          <div class="muted" style="font-style:italic; margin-top:0.2rem;">"${esc(k.ornek_cumle)}"</div>
         </div>
       `).join("");
     }
+    document.getElementById("s-ara").addEventListener("input", sozlukGoster);
+    document.getElementById("s-adet").addEventListener("input", sozlukGoster);
+    sozlukGoster();
 
-    fetch("../veri/tekerlemeler.json")
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((veri) => {
-        if (Array.isArray(veri.tekerlemeler) && veri.tekerlemeler.length) {
-          tekerlemeler = veri.tekerlemeler;
-        }
-      })
-      .catch(() => {})
-      .finally(() => {
-        grupSecenekleriniDoldur();
-        tekerlemeGoster();
-      });
-
-    document.getElementById("t-sec").addEventListener("click", tekerlemeGoster);
-
-    // 3. Okuma & Teleprompter
+    // 4. OKUMA, TELEPROMPTER & ANLIK METİN ANALİZİ
     let prompterTimer = null;
-    const metinEl = document.getElementById("o-metin");
-    const hizEl = document.getElementById("o-hiz");
-    const istEl = document.getElementById("o-istatistik");
-    const prompterEl = document.getElementById("o-prompter");
+    const oHavuz = document.getElementById("o-havuz");
+    const oSec = document.getElementById("o-sec");
+    const oIsaretli = document.getElementById("o-isaretli");
+    const oMetin = document.getElementById("o-metin");
+    const oHiz = document.getElementById("o-hiz");
+    const oBoyut = document.getElementById("o-boyut");
+    const oAyna = document.getElementById("o-ayna");
+    const oPrompter = document.getElementById("o-prompter");
+    const oIst = document.getElementById("o-istatistik");
+    const oAnaliz = document.getElementById("o-analiz");
 
-    function okumaGuncelle() {
-      const metin = metinEl.value.trim();
-      const kelimeler = metin ? metin.split(/\s+/).length : 0;
-      const hiz = Math.max(80, Number(hizEl.value) || 130);
-      const sn = Math.round((kelimeler / hiz) * 60);
-      const dk = Math.floor(sn / 60);
-      const kalanSn = String(sn % 60).padStart(2, "0");
-      istEl.textContent = `${kelimeler} kelime · Hedef süre: ${dk} dk ${kalanSn} sn`;
-      prompterEl.textContent = metin;
+    function okumaListesiDoldur() {
+      const havuz = oHavuz.value === "antoloji" ? D.kamu_mali_antoloji : D.okuma_metinleri;
+      oSec.innerHTML = havuz.map((item, i) => {
+        const etiket = oHavuz.value === "antoloji"
+          ? `${item.baslik} — ${item.yazar} (${item.tur})`
+          : `[${item.tur}] ${item.baslik}`;
+        return `<option value="${i}">${esc(etiket)}</option>`;
+      }).join("");
+      okumaSeciliYukle();
     }
-    metinEl.addEventListener("input", okumaGuncelle);
-    hizEl.addEventListener("input", okumaGuncelle);
-    okumaGuncelle();
-
+    function okumaSeciliYukle() {
+      const havuz = oHavuz.value === "antoloji" ? D.kamu_mali_antoloji : D.okuma_metinleri;
+      const item = havuz[Number(oSec.value) || 0];
+      if (!item) return;
+      oMetin.value = (oHavuz.value === "okuma" && oIsaretli.checked && item.isaretli_metin)
+        ? item.isaretli_metin
+        : item.metin;
+      oHiz.value = item.hedef_hiz || 130;
+      okumaGuncelle();
+    }
+    function analizEt(metin) {
+      const reWord = /[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû']+/g;
+      const tokens = [];
+      let m;
+      while ((m = reWord.exec(metin)) !== null) {
+        tokens.push({ word: m[0], start: m.index, end: m.index + m[0].length });
+      }
+      const kelimeler = tokens.map((t) => t.word);
+      const heceSay = (w) => [...w].filter((c) => UNLULER.has(c)).length;
+      const toplamHece = kelimeler.reduce((a, w) => a + heceSay(w), 0);
+      const uzun = [...new Set(kelimeler.map((w) => w.replace(/^'+|'+$/g, "")).filter((w) => heceSay(w) >= 5 && w.length >= 9))];
+      const yumusakG = [...new Set(kelimeler.map((w) => w.replace(/^'+|'+$/g, "")).filter((w) => trLower(w).includes("ğ")))];
+      const sapkali = [...new Set(kelimeler.map((w) => w.replace(/^'+|'+$/g, "")).filter((w) => /[âîûÂÎÛ]/.test(w)))];
+      const ulamalar = [];
+      for (let i = 0; i < tokens.length - 1; i++) {
+        const gap = metin.slice(tokens[i].end, tokens[i + 1].start);
+        if (/[,.;:!?/—–()\n]/.test(gap)) continue;
+        const w1 = tokens[i].word.replace(/^'+|'+$/g, "");
+        const w2 = tokens[i + 1].word.replace(/^'+|'+$/g, "");
+        if (w1 && w2 && UNSUZLER.has(w1[w1.length - 1]) && UNLULER.has(w2[0])) {
+          ulamalar.push(`${w1}‿${w2}`);
+        }
+      }
+      const tokenSet = new Set(kelimeler.map((w) => trLower(w.split("'")[0])));
+      const tuzaklar = [];
+      const seen = new Set();
+      for (const k of D.telaffuz_sozlugu) {
+        const a = trLower(k.sozcuk.split("'")[0]);
+        const s = trLower(k.tdk_sorgu || "");
+        const hit = tokenSet.has(a) || (s.length >= 4 && tokenSet.has(s) && k.kategori !== "yer-adi-vurgusu");
+        if (hit && !seen.has(a)) {
+          seen.add(a);
+          tuzaklar.push(k);
+        }
+      }
+      return { kelime: kelimeler.length, hece: toplamHece, uzun, yumusakG, sapkali, ulamalar, tuzaklar };
+    }
+    function okumaGuncelle() {
+      const metin = oMetin.value.trim();
+      const hiz = Math.max(80, Number(oHiz.value) || 130);
+      const a = analizEt(metin);
+      const sn = Math.round((a.kelime / hiz) * 60);
+      const dk = Math.floor(sn / 60);
+      const kSn = String(sn % 60).padStart(2, "0");
+      oIst.textContent = `${a.kelime} kelime · ${a.hece} hece · Hedef süre (${hiz} k/dk): ${dk} dk ${kSn} sn`;
+      oPrompter.style.fontSize = (Number(oBoyut.value) || 22) + "px";
+      oPrompter.classList.toggle("mirror", oAyna.checked);
+      oPrompter.innerHTML = esc(metin).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+      oAnaliz.innerHTML = `
+        <h4 style="margin:0 0 0.45rem;">Anlık Diksiyon Analizi</h4>
+        <div class="muted"><strong>Olası ulama (${a.ulamalar.length}):</strong> ${esc(a.ulamalar.slice(0, 14).join(", ") || "—")}</div>
+        <div class="muted"><strong>5+ heceli sözcükler (${a.uzun.length}):</strong> ${esc(a.uzun.slice(0, 14).join(", ") || "—")}</div>
+        <div class="muted"><strong>Yumuşak 'ğ' (${a.yumusakG.length}):</strong> ${esc(a.yumusakG.slice(0, 12).join(", ") || "—")}</div>
+        <div class="muted"><strong>Düzeltme işaretli '^' (${a.sapkali.length}):</strong> ${esc(a.sapkali.slice(0, 12).join(", ") || "—")}</div>
+        ${a.tuzaklar.length ? `<div style="margin-top:0.5rem;"><strong>Telaffuz dikkat noktaları (${a.tuzaklar.length}):</strong><br>` +
+          a.tuzaklar.slice(0, 10).map((t) => `<span class="badge warn">${esc(t.sozcuk)} → ${esc(t.dogru_soyleyis)}</span>`).join(" ") + `</div>` : ""}
+      `;
+    }
+    oHavuz.addEventListener("change", okumaListesiDoldur);
+    oSec.addEventListener("change", okumaSeciliYukle);
+    oIsaretli.addEventListener("change", okumaSeciliYukle);
+    [oMetin, oHiz, oBoyut].forEach((el) => el.addEventListener("input", okumaGuncelle));
+    oAyna.addEventListener("change", okumaGuncelle);
     document.getElementById("o-baslat").addEventListener("click", () => {
       if (prompterTimer) clearInterval(prompterTimer);
       okumaGuncelle();
-      const kelimeler = metinEl.value.trim().split(/\s+/).length || 1;
-      const hiz = Math.max(80, Number(hizEl.value) || 130);
+      const kelimeler = Math.max(1, analizEt(oMetin.value).kelime);
+      const hiz = Math.max(80, Number(oHiz.value) || 130);
       const toplamMs = (kelimeler / hiz) * 60 * 1000;
-      const maxScroll = Math.max(1, prompterEl.scrollHeight - prompterEl.clientHeight);
+      const maxScroll = Math.max(1, oPrompter.scrollHeight - oPrompter.clientHeight);
       const adimMs = 50;
       const adimPx = maxScroll / Math.max(1, toplamMs / adimMs);
       prompterTimer = setInterval(() => {
-        prompterEl.scrollTop += adimPx;
-        if (prompterEl.scrollTop >= maxScroll) {
+        oPrompter.scrollTop += adimPx;
+        if (oPrompter.scrollTop >= maxScroll) {
           clearInterval(prompterTimer);
           prompterTimer = null;
         }
@@ -479,25 +928,145 @@ Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürüme
     document.getElementById("o-durdur").addEventListener("click", () => {
       if (prompterTimer) clearInterval(prompterTimer);
       prompterTimer = null;
-      prompterEl.scrollTop = 0;
+      oPrompter.scrollTop = 0;
+    });
+    okumaListesiDoldur();
+
+    // 5. EGZERSİZ STÜDYOSU
+    let exTimer = null;
+    const eKat = document.getElementById("e-kat");
+    [...new Set(D.egzersizler.map((x) => x.kategori))].sort().forEach((k) => {
+      const o = document.createElement("option");
+      o.value = k; o.textContent = k;
+      eKat.appendChild(o);
+    });
+    function egzersizDurdur(msg = "Hazır") {
+      if (exTimer) clearInterval(exTimer);
+      exTimer = null;
+      document.getElementById("e-timer-label").textContent = msg;
+    }
+    document.getElementById("e-timer-stop").addEventListener("click", () => egzersizDurdur());
+    function egzersizGoster() {
+      const kat = eKat.value;
+      const zor = document.getElementById("e-zor").value;
+      const liste = D.egzersizler.filter((e) => (!kat || e.kategori === kat) && (!zor || e.zorluk === zor));
+      document.getElementById("e-liste").innerHTML = liste.map((e) => `
+        <div class="ex-item">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+            <div>
+              <strong>${esc(e.baslik)}</strong>
+              <span class="badge">${esc(e.kategori)}</span>
+              <span class="badge ${esc(e.zorluk)}">${esc(e.zorluk)}</span>
+              <span class="badge">${e.sure_sn} sn</span>
+            </div>
+            <button class="btn teal sm ex-start-btn" data-sure="${e.sure_sn}" data-ad="${esc(e.baslik)}">Sayacı Başlat</button>
+          </div>
+          <div class="muted" style="margin-top:0.35rem;"><strong>Hedef:</strong> ${esc(e.hedef)}</div>
+          <ol style="margin:0.45rem 0; padding-left:1.25rem; font-size:0.92rem;">
+            ${e.adimlar.map((a) => `<li>${esc(a)}</li>`).join("")}
+          </ol>
+          <div class="muted"><strong>Dikkat:</strong> ${esc(e.dikkat_notu)}</div>
+        </div>
+      `).join("");
+      document.querySelectorAll(".ex-start-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          egzersizDurdur();
+          let kalan = Number(btn.dataset.sure);
+          const lbl = document.getElementById("e-timer-label");
+          const ad = btn.dataset.ad;
+          lbl.textContent = `${ad}: ${kalan} sn`;
+          exTimer = setInterval(() => {
+            kalan -= 1;
+            if (kalan <= 0) {
+              egzersizDurdur(`${ad} tamamlandı ✓`);
+              beep(640, 180, 0.06);
+              return;
+            }
+            lbl.textContent = `${ad}: ${kalan} sn`;
+          }, 1000);
+        });
+      });
+    }
+    eKat.addEventListener("change", egzersizGoster);
+    document.getElementById("e-zor").addEventListener("change", egzersizGoster);
+    egzersizGoster();
+
+    // 6. DİKSİYON SINAVI
+    const qKat = document.getElementById("q-kat");
+    [...new Set(D.diksiyon_testi.map((q) => q.kategori))].sort().forEach((k) => {
+      const o = document.createElement("option");
+      o.value = k; o.textContent = k;
+      qKat.appendChild(o);
+    });
+    let quizState = { sorular: [], idx: 0, dogru: 0 };
+    function quizSoruCiz() {
+      const alan = document.getElementById("q-alan");
+      const skorEl = document.getElementById("q-skor");
+      skorEl.textContent = `Skor: ${quizState.dogru} / ${quizState.sorular.length}`;
+      if (quizState.idx >= quizState.sorular.length) {
+        const yuzde = Math.round((100 * quizState.dogru) / Math.max(1, quizState.sorular.length));
+        alan.innerHTML = `<div class="stat-tile" style="text-align:center; padding:1.5rem;">
+          <div class="stat-num">%${yuzde}</div>
+          <div class="stat-label">${quizState.sorular.length} sorudan <strong>${quizState.dogru}</strong> doğru yanıt.</div>
+        </div>`;
+        return;
+      }
+      const s = quizState.sorular[quizState.idx];
+      const harfler = ["A", "B", "C", "D"];
+      alan.innerHTML = `
+        <div><span class="badge">Soru ${quizState.idx + 1} / ${quizState.sorular.length}</span> <span class="badge">${esc(s.kategori)}</span></div>
+        <h3 style="margin:0.6rem 0;">${esc(s.soru)}</h3>
+        <div id="q-opts">${s.secenekler.map((sec, i) =>
+          `<button class="quiz-opt" data-i="${i}"><strong>${harfler[i]})</strong> ${esc(sec)}</button>`
+        ).join("")}</div>
+        <div id="q-feedback" style="margin-top:0.6rem;"></div>
+      `;
+      alan.querySelectorAll(".quiz-opt").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const secim = Number(btn.dataset.i);
+          alan.querySelectorAll(".quiz-opt").forEach((b) => { b.disabled = true; });
+          const dogruBtn = alan.querySelector(`.quiz-opt[data-i="${s.dogru_indeks}"]`);
+          if (dogruBtn) dogruBtn.classList.add("correct");
+          if (secim === s.dogru_indeks) {
+            quizState.dogru += 1;
+            beep(660, 80, 0.05);
+          } else {
+            btn.classList.add("wrong");
+            beep(260, 120, 0.05);
+          }
+          skorEl.textContent = `Skor: ${quizState.dogru} / ${quizState.sorular.length}`;
+          document.getElementById("q-feedback").innerHTML = `
+            <div class="analysis-box" style="margin-top:0.4rem;">
+              <strong>${secim === s.dogru_indeks ? "Doğru!" : "Yanlış."}</strong> ${esc(s.aciklama)}
+              <div style="margin-top:0.6rem;"><button id="q-next" class="btn teal sm">${quizState.idx + 1 < quizState.sorular.length ? "Sonraki Soru →" : "Sonucu Gör"}</button></div>
+            </div>
+          `;
+          document.getElementById("q-next").addEventListener("click", () => {
+            quizState.idx += 1;
+            quizSoruCiz();
+          });
+        });
+      });
+    }
+    document.getElementById("q-baslat").addEventListener("click", () => {
+      const kat = qKat.value;
+      const adet = Math.max(1, Number(document.getElementById("q-adet").value) || 10);
+      const havuz = D.diksiyon_testi.filter((q) => !kat || q.kategori === kat);
+      quizState = {
+        sorular: havuz.slice().sort(() => Math.random() - 0.5).slice(0, adet),
+        idx: 0,
+        dogru: 0
+      };
+      quizSoruCiz();
     });
 
-    // 4. Öz Değerlendirme Rubriği
-    const OLCUTLER = [
-      "Nefes ve durak",
-      "Artikülasyon",
-      "Tempo (~120–140 k/dk)",
-      "Vurgu ve ezgi",
-      "Ulama ve yumuşak ğ",
-      "Dolgu ses kontrolü"
-    ];
-    const slidersEl = document.getElementById("r-sliders");
-    slidersEl.innerHTML = OLCUTLER.map((ad, i) => `
-      <label>${ad}: <strong id="rv-${i}">3</strong>/5
+    // 7. ÖZ DEĞERLENDİRME RUBRİĞİ + SVG GRAFİK + CSV
+    const OLCUTLER = ["Nefes ve durak", "Artikülasyon", "Tempo (~120–140 k/dk)", "Vurgu ve ezgi", "Ulama ve yumuşak ğ", "Dolgu ses kontrolü"];
+    document.getElementById("r-sliders").innerHTML = OLCUTLER.map((ad, i) => `
+      <label>${esc(ad)}: <strong id="rv-${i}">3</strong>/5
         <input type="range" min="1" max="5" value="3" data-idx="${i}" class="r-range" />
       </label>
     `).join("");
-
     function rubrikHesapla() {
       let toplam = 0;
       document.querySelectorAll(".r-range").forEach((el) => {
@@ -509,13 +1078,30 @@ Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürüme
       return toplam;
     }
     document.querySelectorAll(".r-range").forEach((el) => el.addEventListener("input", rubrikHesapla));
-
     function gecmisYukle() {
       const kayitlar = JSON.parse(localStorage.getItem("diksiyon_rubrik") || "[]");
-      const tbody = document.getElementById("r-gecmis");
-      tbody.innerHTML = kayitlar.length
-        ? kayitlar.slice().reverse().map((k) => `<tr><td>${k.tarih}</td><td><strong>${k.puan}/30</strong></td><td>${k.not || "-"}</td></tr>`).join("")
+      document.getElementById("r-gecmis").innerHTML = kayitlar.length
+        ? kayitlar.slice().reverse().map((k) => `<tr><td>${esc(k.tarih)}</td><td><strong>${esc(k.puan)}/30</strong></td><td>${esc(k.not || "-")}</td></tr>`).join("")
         : '<tr><td colspan="3" class="muted">Henüz kayıt yok.</td></tr>';
+      const gEl = document.getElementById("r-grafik");
+      if (kayitlar.length >= 2) {
+        const w = 520, h = 110, pad = 20;
+        const pts = kayitlar.map((k, i) => {
+          const x = pad + (i * (w - 2 * pad)) / (kayitlar.length - 1);
+          const y = h - pad - ((k.puan - 6) / 24) * (h - 2 * pad);
+          return `${x.toFixed(1)},${y.toFixed(1)}`;
+        }).join(" ");
+        gEl.innerHTML = `<svg viewBox="0 0 ${w} ${h}" style="width:100%; max-width:560px; height:auto; background:#fcfaf7; border:1px solid var(--border); border-radius:8px;">
+          <polyline fill="none" stroke="#2a6f68" stroke-width="3" points="${pts}" />
+          ${kayitlar.map((k, i) => {
+            const x = pad + (i * (w - 2 * pad)) / (kayitlar.length - 1);
+            const y = h - pad - ((k.puan - 6) / 24) * (h - 2 * pad);
+            return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#c84b31"><title>${esc(k.tarih)}: ${k.puan}/30</title></circle>`;
+          }).join("")}
+        </svg>`;
+      } else {
+        gEl.innerHTML = '<div class="muted">Grafik için en az 2 kayıt ekle.</div>';
+      }
     }
     document.getElementById("r-kaydet").addEventListener("click", () => {
       const kayitlar = JSON.parse(localStorage.getItem("diksiyon_rubrik") || "[]");
@@ -528,7 +1114,51 @@ Yağmur yağarken dağa değil, eğimli bağ yolundan aşağıya doğru yürüme
       document.getElementById("r-not").value = "";
       gecmisYukle();
     });
+    document.getElementById("r-csv").addEventListener("click", () => {
+      const kayitlar = JSON.parse(localStorage.getItem("diksiyon_rubrik") || "[]");
+      const satirlar = ["tarih,sure_dk,puan_30,grup,not"];
+      kayitlar.forEach((k) => {
+        const temizNot = `"${String(k.not || "").replace(/"/g, '""')}"`;
+        satirlar.push(`${k.tarih},15,${k.puan},genel,${temizNot}`);
+      });
+      const blob = new Blob([satirlar.join("\n") + "\n"], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "pratik_gunlugu.csv";
+      a.click();
+    });
     gecmisYukle();
+
+    // 8. VERİ ÖZETİ
+    const setler = [
+      ["Tekerlemeler", D.tekerlemeler, "grup"],
+      ["Telaffuz Sözlüğü", D.telaffuz_sozlugu, "kategori"],
+      ["Okuma Metinleri", D.okuma_metinleri, "tur"],
+      ["Kamu Malı Antoloji", D.kamu_mali_antoloji, "tur"],
+      ["Egzersizler", D.egzersizler, "kategori"],
+      ["Diksiyon Sınavı", D.diksiyon_testi, "kategori"]
+    ];
+    document.getElementById("v-tiles").innerHTML = setler.map(([ad, arr]) => `
+      <div class="stat-tile">
+        <div class="stat-num">${arr.length}</div>
+        <div class="stat-label">${esc(ad)}</div>
+      </div>
+    `).join("");
+    document.getElementById("v-detay").innerHTML = setler.map(([ad, arr, alan]) => {
+      const sayac = {};
+      arr.forEach((x) => { const k = x[alan] || "?"; sayac[k] = (sayac[k] || 0) + 1; });
+      const max = Math.max(1, ...Object.values(sayac));
+      return `<div class="stat-tile">
+        <h4 style="margin:0 0 0.5rem;">${esc(ad)} (${arr.length})</h4>
+        ${Object.entries(sayac).sort().map(([k, v]) => `
+          <div class="bar-row">
+            <span style="min-width:128px;">${esc(k)}</span>
+            <div class="bar-track"><div class="bar-fill" style="width:${Math.round((v / max) * 100)}%"></div></div>
+            <strong style="min-width:26px; text-align:right;">${v}</strong>
+          </div>
+        `).join("")}
+      </div>`;
+    }).join("");
   </script>
 </body>
 </html>
